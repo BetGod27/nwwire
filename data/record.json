@@ -2981,11 +2981,12 @@
           "key": "home",
           "teamId": "34",
           "oppAbbr": "BAL",
-          "ml": -330,
+          "ml": -315,
           "model": 0.8340000000000001,
-          "market": 0.7369226063016213,
-          "edge": 0.09707739369837876,
-          "steam": true
+          "market": 0.7293331159302137,
+          "edge": 0.10466688406978641,
+          "steam": true,
+          "result": null
         },
         {
           "ev": {
@@ -3016,11 +3017,12 @@
           "key": "home",
           "teamId": "16",
           "oppAbbr": "ATL",
-          "ml": -299,
+          "ml": -316,
           "model": 0.8029999999999999,
-          "market": 0.7205021154977723,
-          "edge": 0.08249788450222761,
-          "steam": true
+          "market": 0.7300384176098017,
+          "edge": 0.07296158239019823,
+          "steam": true,
+          "result": null
         },
         {
           "ev": {
@@ -3051,23 +3053,99 @@
           "key": "away",
           "teamId": "20",
           "oppAbbr": "MIA",
-          "ml": -280,
+          "ml": -304,
           "model": 0.693,
-          "market": 0.707332101047443,
-          "edge": -0.014332101047443091,
-          "steam": true
+          "market": 0.7219162995594715,
+          "edge": -0.028916299559471503,
+          "steam": true,
+          "result": null
         }
       ],
-      "odds": "+136"
+      "odds": "+130"
     },
     "prop": {
       "legs": [
-
+        {
+          "ev": {
+            "id": "401873093",
+            "date": "2026-11-29T21:05Z",
+            "shortName": "NE @ LAC",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "24",
+                      "abbreviation": "LAC"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "17",
+                      "abbreviation": "NE"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "2991662",
+          "type": "Total Receiving Yards (incl. overtime)",
+          "t": {
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
+          },
+          "line": 31.5,
+          "open": 24.5,
+          "games": [
+            {
+              "v": 48.0,
+              "opp": "DET"
+            },
+            {
+              "v": 36.0,
+              "opp": "GB"
+            },
+            {
+              "v": 53.0,
+              "opp": "BUF"
+            },
+            {
+              "v": 87.0,
+              "opp": "JAX"
+            },
+            {
+              "v": 18.0,
+              "opp": "PIT"
+            },
+            {
+              "v": 51.0,
+              "opp": "SEA"
+            }
+          ],
+          "avg": 48.833333333333336,
+          "side": "over",
+          "hits": 5,
+          "hitRate": 0.8333333333333334,
+          "move": 7.0,
+          "moveAgrees": 1,
+          "edge": 0.5502645502645503,
+          "name": "Mack Hollins",
+          "pos": "WR",
+          "teamAbbr": "NE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png",
+          "score": 0.7635978835978837,
+          "result": null
+        }
       ],
-      "odds": null
+      "odds": "-110"
     },
-    "locked": false,
-    "lockAt": "2026-11-29T14:00:00Z"
+    "locked": true,
+    "lockAt": "2026-11-29T14:00:00Z",
+    "lockedAt": "2026-11-29T17:53:07Z"
   },
   "totals": {
     "game": {
@@ -3081,6 +3159,6 @@
       "units": 5.92
     }
   },
-  "updated": "2026-11-29T07:29:31Z",
+  "updated": "2026-11-29T17:53:07Z",
   "since": "Week 3, 2026"
 }

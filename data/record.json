@@ -1,6 +1,216 @@
 {
   "history": [
     {
+      "key": "2026-2-12",
+      "season": 2026,
+      "week": 12,
+      "label": "Week 12",
+      "game": {
+        "legs": [
+          {
+            "ev": {
+              "id": "401873085",
+              "date": "2026-11-29T18:00Z",
+              "shortName": "BAL @ HOU",
+              "competitions": [
+                {
+                  "competitors": [
+                    {
+                      "homeAway": "home",
+                      "team": {
+                        "id": "34",
+                        "abbreviation": "HOU"
+                      }
+                    },
+                    {
+                      "homeAway": "away",
+                      "team": {
+                        "id": "33",
+                        "abbreviation": "BAL"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "key": "home",
+            "teamId": "34",
+            "oppAbbr": "BAL",
+            "ml": -315,
+            "model": 0.8340000000000001,
+            "market": 0.7293331159302137,
+            "edge": 0.10466688406978641,
+            "steam": true,
+            "result": "win",
+            "final": "26-23"
+          },
+          {
+            "ev": {
+              "id": "401873084",
+              "date": "2026-11-29T18:00Z",
+              "shortName": "ATL @ MIN",
+              "competitions": [
+                {
+                  "competitors": [
+                    {
+                      "homeAway": "home",
+                      "team": {
+                        "id": "16",
+                        "abbreviation": "MIN"
+                      }
+                    },
+                    {
+                      "homeAway": "away",
+                      "team": {
+                        "id": "1",
+                        "abbreviation": "ATL"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "key": "home",
+            "teamId": "16",
+            "oppAbbr": "ATL",
+            "ml": -316,
+            "model": 0.8029999999999999,
+            "market": 0.7300384176098017,
+            "edge": 0.07296158239019823,
+            "steam": true,
+            "result": "win",
+            "final": "28-14"
+          },
+          {
+            "ev": {
+              "id": "401873089",
+              "date": "2026-11-29T18:00Z",
+              "shortName": "NYJ @ MIA",
+              "competitions": [
+                {
+                  "competitors": [
+                    {
+                      "homeAway": "home",
+                      "team": {
+                        "id": "15",
+                        "abbreviation": "MIA"
+                      }
+                    },
+                    {
+                      "homeAway": "away",
+                      "team": {
+                        "id": "20",
+                        "abbreviation": "NYJ"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "key": "away",
+            "teamId": "20",
+            "oppAbbr": "MIA",
+            "ml": -304,
+            "model": 0.693,
+            "market": 0.7219162995594715,
+            "edge": -0.028916299559471503,
+            "steam": true,
+            "result": "win",
+            "final": "23-12"
+          }
+        ],
+        "odds": "+130",
+        "result": "win",
+        "units": 1.3
+      },
+      "prop": {
+        "legs": [
+          {
+            "ev": {
+              "id": "401873093",
+              "date": "2026-11-29T21:05Z",
+              "shortName": "NE @ LAC",
+              "competitions": [
+                {
+                  "competitors": [
+                    {
+                      "homeAway": "home",
+                      "team": {
+                        "id": "24",
+                        "abbreviation": "LAC"
+                      }
+                    },
+                    {
+                      "homeAway": "away",
+                      "team": {
+                        "id": "17",
+                        "abbreviation": "NE"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "ath": "2991662",
+            "type": "Total Receiving Yards (incl. overtime)",
+            "t": {
+              "stat": "receivingYards",
+              "label": "receiving yards",
+              "min": 30
+            },
+            "line": 31.5,
+            "open": 24.5,
+            "games": [
+              {
+                "v": 48.0,
+                "opp": "DET"
+              },
+              {
+                "v": 36.0,
+                "opp": "GB"
+              },
+              {
+                "v": 53.0,
+                "opp": "BUF"
+              },
+              {
+                "v": 87.0,
+                "opp": "JAX"
+              },
+              {
+                "v": 18.0,
+                "opp": "PIT"
+              },
+              {
+                "v": 51.0,
+                "opp": "SEA"
+              }
+            ],
+            "avg": 48.833333333333336,
+            "side": "over",
+            "hits": 5,
+            "hitRate": 0.8333333333333334,
+            "move": 7.0,
+            "moveAgrees": 1,
+            "edge": 0.5502645502645503,
+            "name": "Mack Hollins",
+            "pos": "WR",
+            "teamAbbr": "NE",
+            "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png",
+            "score": 0.7635978835978837,
+            "result": "win",
+            "actual": 32.0
+          }
+        ],
+        "odds": "-110",
+        "result": "win",
+        "units": 0.91
+      },
+      "locked": true,
+      "lockAt": "2026-11-29T14:00:00Z",
+      "lockedAt": "2026-11-29T17:53:07Z"
+    },
+    {
       "key": "2026-2-11",
       "season": 2026,
       "week": 11,
@@ -2946,106 +3156,32 @@
     }
   ],
   "current": {
-    "key": "2026-2-12",
+    "key": "2026-2-13",
     "season": 2026,
-    "week": 12,
-    "label": "Week 12",
+    "week": 13,
+    "label": "Week 13",
     "game": {
       "legs": [
         {
           "ev": {
-            "id": "401873085",
-            "date": "2026-11-29T18:00Z",
-            "shortName": "BAL @ HOU",
+            "id": "401873097",
+            "date": "2026-12-06T18:00Z",
+            "shortName": "CIN @ CLE",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "34",
-                      "abbreviation": "HOU"
+                      "id": "5",
+                      "abbreviation": "CLE"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "33",
-                      "abbreviation": "BAL"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "key": "home",
-          "teamId": "34",
-          "oppAbbr": "BAL",
-          "ml": -315,
-          "model": 0.8340000000000001,
-          "market": 0.7293331159302137,
-          "edge": 0.10466688406978641,
-          "steam": true,
-          "result": "win",
-          "final": "26-23"
-        },
-        {
-          "ev": {
-            "id": "401873084",
-            "date": "2026-11-29T18:00Z",
-            "shortName": "ATL @ MIN",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "16",
-                      "abbreviation": "MIN"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "1",
-                      "abbreviation": "ATL"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "key": "home",
-          "teamId": "16",
-          "oppAbbr": "ATL",
-          "ml": -316,
-          "model": 0.8029999999999999,
-          "market": 0.7300384176098017,
-          "edge": 0.07296158239019823,
-          "steam": true,
-          "result": "win",
-          "final": "28-14"
-        },
-        {
-          "ev": {
-            "id": "401873089",
-            "date": "2026-11-29T18:00Z",
-            "shortName": "NYJ @ MIA",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "15",
-                      "abbreviation": "MIA"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "20",
-                      "abbreviation": "NYJ"
+                      "id": "4",
+                      "abbreviation": "CIN"
                     }
                   }
                 ]
@@ -3053,107 +3189,320 @@
             ]
           },
           "key": "away",
-          "teamId": "20",
-          "oppAbbr": "MIA",
-          "ml": -304,
-          "model": 0.693,
-          "market": 0.7219162995594715,
-          "edge": -0.028916299559471503,
-          "steam": true,
-          "result": "win",
-          "final": "23-12"
-        }
-      ],
-      "odds": "+130",
-      "result": "win",
-      "units": 1.3
-    },
-    "prop": {
-      "legs": [
+          "teamId": "4",
+          "oppAbbr": "CLE",
+          "ml": -336,
+          "model": 0.8690000000000001,
+          "market": 0.7408710536325599,
+          "edge": 0.1281289463674402,
+          "steam": true
+        },
         {
           "ev": {
-            "id": "401873093",
-            "date": "2026-11-29T21:05Z",
-            "shortName": "NE @ LAC",
+            "id": "401873098",
+            "date": "2026-12-06T18:00Z",
+            "shortName": "DET @ ATL",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "24",
-                      "abbreviation": "LAC"
+                      "id": "1",
+                      "abbreviation": "ATL"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "17",
-                      "abbreviation": "NE"
+                      "id": "8",
+                      "abbreviation": "DET"
                     }
                   }
                 ]
               }
             ]
           },
-          "ath": "2991662",
+          "key": "away",
+          "teamId": "8",
+          "oppAbbr": "ATL",
+          "ml": -247,
+          "model": 0.802,
+          "market": 0.6832236331601866,
+          "edge": 0.11877636683981341,
+          "steam": true
+        },
+        {
+          "ev": {
+            "id": "401873101",
+            "date": "2026-12-06T18:00Z",
+            "shortName": "LAC @ TB",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "27",
+                      "abbreviation": "TB"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "24",
+                      "abbreviation": "LAC"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "key": "home",
+          "teamId": "27",
+          "oppAbbr": "LAC",
+          "ml": -308,
+          "model": 0.753,
+          "market": 0.7254374158815613,
+          "edge": 0.027562584118438704,
+          "steam": true
+        }
+      ],
+      "odds": "+141"
+    },
+    "prop": {
+      "legs": [
+        {
+          "ev": {
+            "id": "401873107",
+            "date": "2026-12-07T01:20Z",
+            "shortName": "HOU @ PIT",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "23",
+                      "abbreviation": "PIT"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "34",
+                      "abbreviation": "HOU"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "3116407",
+          "type": "Total Passing Yards (incl. overtime)",
+          "t": {
+            "stat": "passingYards",
+            "label": "passing yards",
+            "min": 150
+          },
+          "line": 163.5,
+          "open": 186.5,
+          "games": [
+            {
+              "v": 142.0,
+              "opp": "DEN"
+            },
+            {
+              "v": 2.0,
+              "opp": "CIN"
+            },
+            {
+              "v": 0.0,
+              "opp": "CLE"
+            },
+            {
+              "v": 0.0,
+              "opp": "IND"
+            },
+            {
+              "v": 0.0,
+              "opp": "CLE"
+            },
+            {
+              "v": 0.0,
+              "opp": "CIN"
+            },
+            {
+              "v": 0.0,
+              "opp": "NE"
+            }
+          ],
+          "avg": 20.571428571428573,
+          "side": "under",
+          "hits": 7,
+          "hitRate": 1.0,
+          "move": -23.0,
+          "moveAgrees": 1,
+          "edge": 0.874180865006553,
+          "name": "Mason Rudolph",
+          "pos": "QB",
+          "teamAbbr": "PIT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
+          "score": 0.88
+        },
+        {
+          "ev": {
+            "id": "401873097",
+            "date": "2026-12-06T18:00Z",
+            "shortName": "CIN @ CLE",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "5",
+                      "abbreviation": "CLE"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "4",
+                      "abbreviation": "CIN"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4432762",
+          "type": "Total Passing Yards (incl. overtime)",
+          "t": {
+            "stat": "passingYards",
+            "label": "passing yards",
+            "min": 150
+          },
+          "line": 201.5,
+          "open": 215.5,
+          "games": [
+            {
+              "v": 0.0,
+              "opp": "LV"
+            },
+            {
+              "v": 297.0,
+              "opp": "NO"
+            },
+            {
+              "v": 2.0,
+              "opp": "PIT"
+            },
+            {
+              "v": 0.0,
+              "opp": "PIT"
+            },
+            {
+              "v": 0.0,
+              "opp": "CAR"
+            }
+          ],
+          "avg": 59.8,
+          "side": "under",
+          "hits": 4,
+          "hitRate": 0.8,
+          "move": -14.0,
+          "moveAgrees": 1,
+          "edge": 0.7032258064516128,
+          "name": "Shedeur Sanders",
+          "pos": "QB",
+          "teamAbbr": "CLE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432762.png",
+          "score": 0.7999999999999999
+        },
+        {
+          "ev": {
+            "id": "401873103",
+            "date": "2026-12-06T21:05Z",
+            "shortName": "MIA @ DEN",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "7",
+                      "abbreviation": "DEN"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "15",
+                      "abbreviation": "MIA"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4600981",
           "type": "Total Receiving Yards (incl. overtime)",
           "t": {
             "stat": "receivingYards",
             "label": "receiving yards",
             "min": 30
           },
-          "line": 31.5,
-          "open": 24.5,
+          "line": 30.5,
+          "open": 28.5,
           "games": [
             {
-              "v": 48.0,
-              "opp": "DET"
-            },
-            {
-              "v": 36.0,
-              "opp": "GB"
-            },
-            {
-              "v": 53.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 87.0,
-              "opp": "JAX"
-            },
-            {
-              "v": 18.0,
+              "v": 42.0,
               "opp": "PIT"
             },
             {
-              "v": 51.0,
-              "opp": "SEA"
+              "v": 32.0,
+              "opp": "LV"
+            },
+            {
+              "v": 56.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 47.0,
+              "opp": "SF"
+            },
+            {
+              "v": 44.0,
+              "opp": "LAR"
+            },
+            {
+              "v": 0.0,
+              "opp": "JAX"
+            },
+            {
+              "v": 42.0,
+              "opp": "KC"
             }
           ],
-          "avg": 48.833333333333336,
+          "avg": 37.57142857142857,
           "side": "over",
-          "hits": 5,
-          "hitRate": 0.8333333333333334,
-          "move": 7.0,
+          "hits": 6,
+          "hitRate": 0.8571428571428571,
+          "move": 2.0,
           "moveAgrees": 1,
-          "edge": 0.5502645502645503,
-          "name": "Mack Hollins",
+          "edge": 0.23185011709601866,
+          "name": "Pat Bryant",
           "pos": "WR",
-          "teamAbbr": "NE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png",
-          "score": 0.7635978835978837,
-          "result": "win",
-          "actual": 32.0
+          "teamAbbr": "DEN",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
+          "score": 0.4547072599531615
         }
       ],
-      "odds": "-110",
-      "result": "win",
-      "units": 0.91
+      "odds": "+596"
     },
-    "locked": true,
-    "lockAt": "2026-11-29T14:00:00Z",
-    "lockedAt": "2026-11-29T17:53:07Z"
+    "locked": false,
+    "lockAt": "2026-12-06T14:00:00Z"
   },
   "totals": {
     "game": {
@@ -3167,6 +3516,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-02T02:34:37Z",
+  "updated": "2026-12-03T02:20:52Z",
   "since": "Week 3, 2026"
 }

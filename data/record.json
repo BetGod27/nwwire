@@ -3191,10 +3191,10 @@
           "key": "away",
           "teamId": "4",
           "oppAbbr": "CLE",
-          "ml": -336,
+          "ml": -353,
           "model": 0.8690000000000001,
-          "market": 0.7408710536325599,
-          "edge": 0.1281289463674402,
+          "market": 0.7490290804935208,
+          "edge": 0.11997091950647931,
           "steam": true
         },
         {
@@ -3226,49 +3226,49 @@
           "key": "away",
           "teamId": "8",
           "oppAbbr": "ATL",
-          "ml": -247,
+          "ml": -249,
           "model": 0.802,
-          "market": 0.6832236331601866,
-          "edge": 0.11877636683981341,
+          "market": 0.6851459244891515,
+          "edge": 0.11685407551084859,
           "steam": true
         },
         {
           "ev": {
-            "id": "401873101",
+            "id": "401873099",
             "date": "2026-12-06T18:00Z",
-            "shortName": "LAC @ TB",
+            "shortName": "GB @ NO",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "27",
-                      "abbreviation": "TB"
+                      "id": "18",
+                      "abbreviation": "NO"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "24",
-                      "abbreviation": "LAC"
+                      "id": "9",
+                      "abbreviation": "GB"
                     }
                   }
                 ]
               }
             ]
           },
-          "key": "home",
-          "teamId": "27",
-          "oppAbbr": "LAC",
-          "ml": -308,
-          "model": 0.753,
-          "market": 0.7254374158815613,
-          "edge": 0.027562584118438704,
+          "key": "away",
+          "teamId": "9",
+          "oppAbbr": "NO",
+          "ml": -266,
+          "model": 0.74,
+          "market": 0.6986513412485386,
+          "edge": 0.04134865875146143,
           "steam": true
         }
       ],
-      "odds": "+141"
+      "odds": "+147"
     },
     "prop": {
       "legs": [
@@ -3305,7 +3305,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 163.5,
+          "line": 160.5,
           "open": 186.5,
           "games": [
             {
@@ -3341,9 +3341,9 @@
           "side": "under",
           "hits": 7,
           "hitRate": 1.0,
-          "move": -23.0,
+          "move": -26.0,
           "moveAgrees": 1,
-          "edge": 0.874180865006553,
+          "edge": 0.8718291054739652,
           "name": "Mason Rudolph",
           "pos": "QB",
           "teamAbbr": "PIT",
@@ -3352,154 +3352,100 @@
         },
         {
           "ev": {
-            "id": "401873097",
+            "id": "401873100",
             "date": "2026-12-06T18:00Z",
-            "shortName": "CIN @ CLE",
+            "shortName": "JAX @ CHI",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "5",
-                      "abbreviation": "CLE"
+                      "id": "3",
+                      "abbreviation": "CHI"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "4",
-                      "abbreviation": "CIN"
+                      "id": "30",
+                      "abbreviation": "JAX"
                     }
                   }
                 ]
               }
             ]
           },
-          "ath": "4432762",
-          "type": "Total Passing Yards (incl. overtime)",
+          "ath": "4685504",
+          "type": "Total Receptions (incl. overtime)",
           "t": {
-            "stat": "passingYards",
-            "label": "passing yards",
-            "min": 150
+            "stat": "receptions",
+            "label": "receptions",
+            "min": 2.5
           },
-          "line": 201.5,
-          "open": 215.5,
+          "line": 2.5,
+          "open": 3.5,
           "games": [
             {
-              "v": 0.0,
-              "opp": "LV"
+              "v": 5.0,
+              "opp": "DET"
             },
             {
-              "v": 297.0,
+              "v": 1.0,
               "opp": "NO"
             },
             {
               "v": 2.0,
-              "opp": "PIT"
+              "opp": "TB"
             },
             {
               "v": 0.0,
-              "opp": "PIT"
+              "opp": "SEA"
+            },
+            {
+              "v": 0.0,
+              "opp": "NE"
+            },
+            {
+              "v": 0.0,
+              "opp": "ATL"
+            },
+            {
+              "v": 0.0,
+              "opp": "GB"
+            },
+            {
+              "v": 1.0,
+              "opp": "NYJ"
+            },
+            {
+              "v": 1.0,
+              "opp": "PHI"
+            },
+            {
+              "v": 1.0,
+              "opp": "MIN"
             },
             {
               "v": 0.0,
               "opp": "CAR"
             }
           ],
-          "avg": 59.8,
+          "avg": 1.0,
           "side": "under",
-          "hits": 4,
-          "hitRate": 0.8,
-          "move": -14.0,
+          "hits": 10,
+          "hitRate": 0.9090909090909091,
+          "move": -1.0,
           "moveAgrees": 1,
-          "edge": 0.7032258064516128,
-          "name": "Shedeur Sanders",
-          "pos": "QB",
-          "teamAbbr": "CLE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432762.png",
-          "score": 0.7999999999999999
-        },
-        {
-          "ev": {
-            "id": "401873103",
-            "date": "2026-12-06T21:05Z",
-            "shortName": "MIA @ DEN",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "7",
-                      "abbreviation": "DEN"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "15",
-                      "abbreviation": "MIA"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "4600981",
-          "type": "Total Receiving Yards (incl. overtime)",
-          "t": {
-            "stat": "receivingYards",
-            "label": "receiving yards",
-            "min": 30
-          },
-          "line": 30.5,
-          "open": 28.5,
-          "games": [
-            {
-              "v": 42.0,
-              "opp": "PIT"
-            },
-            {
-              "v": 32.0,
-              "opp": "LV"
-            },
-            {
-              "v": 56.0,
-              "opp": "CAR"
-            },
-            {
-              "v": 47.0,
-              "opp": "SF"
-            },
-            {
-              "v": 44.0,
-              "opp": "LAR"
-            },
-            {
-              "v": 0.0,
-              "opp": "JAX"
-            },
-            {
-              "v": 42.0,
-              "opp": "KC"
-            }
-          ],
-          "avg": 37.57142857142857,
-          "side": "over",
-          "hits": 6,
-          "hitRate": 0.8571428571428571,
-          "move": 2.0,
-          "moveAgrees": 1,
-          "edge": 0.23185011709601866,
-          "name": "Pat Bryant",
-          "pos": "WR",
-          "teamAbbr": "DEN",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
-          "score": 0.4547072599531615
+          "edge": 0.6,
+          "name": "Sam Roush",
+          "pos": "TE",
+          "teamAbbr": "CHI",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685504.png",
+          "score": 0.8436363636363636
         }
       ],
-      "odds": "+596"
+      "odds": "+264"
     },
     "locked": false,
     "lockAt": "2026-12-06T14:00:00Z"
@@ -3516,6 +3462,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-03T02:20:52Z",
+  "updated": "2026-12-04T04:19:18Z",
   "since": "Week 3, 2026"
 }

@@ -3191,10 +3191,10 @@
           "key": "away",
           "teamId": "4",
           "oppAbbr": "CLE",
-          "ml": -353,
-          "model": 0.8690000000000001,
-          "market": 0.7490290804935208,
-          "edge": 0.11997091950647931,
+          "ml": -348,
+          "model": 0.872,
+          "market": 0.7464514522445838,
+          "edge": 0.12554854775541624,
           "steam": true
         },
         {
@@ -3226,49 +3226,49 @@
           "key": "away",
           "teamId": "8",
           "oppAbbr": "ATL",
-          "ml": -249,
-          "model": 0.802,
-          "market": 0.6851459244891515,
-          "edge": 0.11685407551084859,
+          "ml": -246,
+          "model": 0.8029999999999999,
+          "market": 0.6829701845370082,
+          "edge": 0.12002981546299174,
           "steam": true
         },
         {
           "ev": {
-            "id": "401873099",
+            "id": "401873101",
             "date": "2026-12-06T18:00Z",
-            "shortName": "GB @ NO",
+            "shortName": "LAC @ TB",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "18",
-                      "abbreviation": "NO"
+                      "id": "27",
+                      "abbreviation": "TB"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "9",
-                      "abbreviation": "GB"
+                      "id": "24",
+                      "abbreviation": "LAC"
                     }
                   }
                 ]
               }
             ]
           },
-          "key": "away",
-          "teamId": "9",
-          "oppAbbr": "NO",
-          "ml": -266,
-          "model": 0.74,
-          "market": 0.6986513412485386,
-          "edge": 0.04134865875146143,
+          "key": "home",
+          "teamId": "27",
+          "oppAbbr": "LAC",
+          "ml": -296,
+          "model": 0.7559999999999999,
+          "market": 0.7182216656230431,
+          "edge": 0.03777833437695677,
           "steam": true
         }
       ],
-      "odds": "+147"
+      "odds": "+142"
     },
     "prop": {
       "legs": [
@@ -3305,7 +3305,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 160.5,
+          "line": 159.5,
           "open": 186.5,
           "games": [
             {
@@ -3341,9 +3341,9 @@
           "side": "under",
           "hits": 7,
           "hitRate": 1.0,
-          "move": -26.0,
+          "move": -27.0,
           "moveAgrees": 1,
-          "edge": 0.8718291054739652,
+          "edge": 0.8710255261979399,
           "name": "Mason Rudolph",
           "pos": "QB",
           "teamAbbr": "PIT",
@@ -3462,6 +3462,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-04T04:19:18Z",
+  "updated": "2026-12-04T14:52:29Z",
   "since": "Week 3, 2026"
 }

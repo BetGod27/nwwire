@@ -3191,10 +3191,10 @@
           "key": "away",
           "teamId": "4",
           "oppAbbr": "CLE",
-          "ml": -337,
+          "ml": -356,
           "model": 0.872,
-          "market": 0.7415180050158519,
-          "edge": 0.13048199498414814,
+          "market": 0.7503558524033723,
+          "edge": 0.12164414759662767,
           "steam": true
         },
         {
@@ -3261,14 +3261,14 @@
           "key": "home",
           "teamId": "27",
           "oppAbbr": "LAC",
-          "ml": -298,
+          "ml": -304,
           "model": 0.7559999999999999,
-          "market": 0.7197459405410733,
-          "edge": 0.03625405945892657,
+          "market": 0.723075235797324,
+          "edge": 0.03292476420267587,
           "steam": true
         }
       ],
-      "odds": "+128"
+      "odds": "+124"
     },
     "prop": {
       "legs": [
@@ -3305,7 +3305,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 155.5,
+          "line": 153.5,
           "open": 186.5,
           "games": [
             {
@@ -3341,9 +3341,9 @@
           "side": "under",
           "hits": 7,
           "hitRate": 1.0,
-          "move": -31.0,
+          "move": -33.0,
           "moveAgrees": 1,
-          "edge": 0.8677078548461185,
+          "edge": 0.8659841786877617,
           "name": "Mason Rudolph",
           "pos": "QB",
           "teamAbbr": "PIT",
@@ -3477,7 +3477,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 175.5,
+          "line": 176.5,
           "open": 215.5,
           "games": [
             {
@@ -3505,9 +3505,9 @@
           "side": "under",
           "hits": 4,
           "hitRate": 0.8,
-          "move": -40.0,
+          "move": -39.0,
           "moveAgrees": 1,
-          "edge": 0.6592592592592593,
+          "edge": 0.6611898016997168,
           "name": "Shedeur Sanders",
           "pos": "QB",
           "teamAbbr": "CLE",
@@ -3532,6 +3532,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-04T22:31:05Z",
+  "updated": "2026-12-05T07:48:48Z",
   "since": "Week 3, 2026"
 }

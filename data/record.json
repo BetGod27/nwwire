@@ -3261,14 +3261,14 @@
           "key": "home",
           "teamId": "27",
           "oppAbbr": "LAC",
-          "ml": -304,
+          "ml": -299,
           "model": 0.7559999999999999,
-          "market": 0.723075235797324,
-          "edge": 0.03292476420267587,
+          "market": 0.7199154832686354,
+          "edge": 0.03608451673136448,
           "steam": true
         }
       ],
-      "odds": "+124"
+      "odds": "+125"
     },
     "prop": {
       "legs": [
@@ -3305,7 +3305,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 153.5,
+          "line": 159.5,
           "open": 186.5,
           "games": [
             {
@@ -3341,9 +3341,9 @@
           "side": "under",
           "hits": 7,
           "hitRate": 1.0,
-          "move": -33.0,
+          "move": -27.0,
           "moveAgrees": 1,
-          "edge": 0.8659841786877617,
+          "edge": 0.8710255261979399,
           "name": "Mason Rudolph",
           "pos": "QB",
           "teamAbbr": "PIT",
@@ -3532,6 +3532,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-05T07:48:48Z",
+  "updated": "2026-12-05T18:01:13Z",
   "since": "Week 3, 2026"
 }

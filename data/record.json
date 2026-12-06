@@ -3191,10 +3191,45 @@
           "key": "away",
           "teamId": "4",
           "oppAbbr": "CLE",
-          "ml": -330,
+          "ml": -361,
           "model": 0.872,
-          "market": 0.7379806227530314,
-          "edge": 0.13401937724696855,
+          "market": 0.7523741996476302,
+          "edge": 0.1196258003523698,
+          "steam": true
+        },
+        {
+          "ev": {
+            "id": "401873095",
+            "date": "2026-12-06T18:00Z",
+            "shortName": "SF @ NYG",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "19",
+                      "abbreviation": "NYG"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "25",
+                      "abbreviation": "SF"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "key": "away",
+          "teamId": "25",
+          "oppAbbr": "NYG",
+          "ml": -370,
+          "model": 0.8370000000000001,
+          "market": 0.7566658037794461,
+          "edge": 0.08033419622055393,
           "steam": true
         },
         {
@@ -3226,49 +3261,14 @@
           "key": "away",
           "teamId": "8",
           "oppAbbr": "ATL",
-          "ml": -326,
+          "ml": -313,
           "model": 0.8029999999999999,
-          "market": 0.7336834208552138,
-          "edge": 0.06931657914478617,
-          "steam": true
-        },
-        {
-          "ev": {
-            "id": "401873101",
-            "date": "2026-12-06T18:00Z",
-            "shortName": "LAC @ TB",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "27",
-                      "abbreviation": "TB"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "24",
-                      "abbreviation": "LAC"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "key": "home",
-          "teamId": "27",
-          "oppAbbr": "LAC",
-          "ml": -297,
-          "model": 0.7559999999999999,
-          "market": 0.7189858006427227,
-          "edge": 0.03701419935727723,
+          "market": 0.7284716834755625,
+          "edge": 0.07452831652443748,
           "steam": true
         }
       ],
-      "odds": "+128"
+      "odds": "+114"
     },
     "prop": {
       "legs": [
@@ -3477,7 +3477,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 182.5,
+          "line": 181.5,
           "open": 215.5,
           "games": [
             {
@@ -3505,9 +3505,9 @@
           "side": "under",
           "hits": 4,
           "hitRate": 0.8,
-          "move": -33.0,
+          "move": -34.0,
           "moveAgrees": 1,
-          "edge": 0.6723287671232877,
+          "edge": 0.6705234159779615,
           "name": "Shedeur Sanders",
           "pos": "QB",
           "teamAbbr": "CLE",
@@ -3532,6 +3532,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-06T00:07:31Z",
+  "updated": "2026-12-06T07:36:37Z",
   "since": "Week 3, 2026"
 }

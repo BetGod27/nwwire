@@ -3191,11 +3191,12 @@
           "key": "away",
           "teamId": "4",
           "oppAbbr": "CLE",
-          "ml": -361,
+          "ml": -325,
           "model": 0.872,
-          "market": 0.7523741996476302,
-          "edge": 0.1196258003523698,
-          "steam": true
+          "market": 0.7351612400685464,
+          "edge": 0.13683875993145356,
+          "steam": true,
+          "result": null
         },
         {
           "ev": {
@@ -3226,11 +3227,12 @@
           "key": "away",
           "teamId": "25",
           "oppAbbr": "NYG",
-          "ml": -370,
+          "ml": -354,
           "model": 0.8370000000000001,
-          "market": 0.7566658037794461,
-          "edge": 0.08033419622055393,
-          "steam": true
+          "market": 0.7496360347641947,
+          "edge": 0.08736396523580536,
+          "steam": true,
+          "result": null
         },
         {
           "ev": {
@@ -3261,14 +3263,15 @@
           "key": "away",
           "teamId": "8",
           "oppAbbr": "ATL",
-          "ml": -313,
+          "ml": -319,
           "model": 0.8029999999999999,
-          "market": 0.7284716834755625,
-          "edge": 0.07452831652443748,
-          "steam": true
+          "market": 0.731585758030006,
+          "edge": 0.07141424196999391,
+          "steam": true,
+          "result": null
         }
       ],
-      "odds": "+114"
+      "odds": "+120"
     },
     "prop": {
       "legs": [
@@ -3305,7 +3308,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 158.5,
+          "line": 159.5,
           "open": 186.5,
           "games": [
             {
@@ -3341,14 +3344,15 @@
           "side": "under",
           "hits": 7,
           "hitRate": 1.0,
-          "move": -28.0,
+          "move": -27.0,
           "moveAgrees": 1,
-          "edge": 0.8702118071203244,
+          "edge": 0.8710255261979399,
           "name": "Mason Rudolph",
           "pos": "QB",
           "teamAbbr": "PIT",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
-          "score": 0.88
+          "score": 0.88,
+          "result": null
         },
         {
           "ev": {
@@ -3442,7 +3446,8 @@
           "pos": "TE",
           "teamAbbr": "CHI",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685504.png",
-          "score": 0.8436363636363636
+          "score": 0.8436363636363636,
+          "result": null
         },
         {
           "ev": {
@@ -3477,7 +3482,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 181.5,
+          "line": 177.5,
           "open": 215.5,
           "games": [
             {
@@ -3505,20 +3510,22 @@
           "side": "under",
           "hits": 4,
           "hitRate": 0.8,
-          "move": -34.0,
+          "move": -38.0,
           "moveAgrees": 1,
-          "edge": 0.6705234159779615,
+          "edge": 0.6630985915492958,
           "name": "Shedeur Sanders",
           "pos": "QB",
           "teamAbbr": "CLE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432762.png",
-          "score": 0.7999999999999999
+          "score": 0.7999999999999999,
+          "result": null
         }
       ],
       "odds": "+596"
     },
-    "locked": false,
-    "lockAt": "2026-12-06T14:00:00Z"
+    "locked": true,
+    "lockAt": "2026-12-06T14:00:00Z",
+    "lockedAt": "2026-12-06T17:53:10Z"
   },
   "totals": {
     "game": {
@@ -3532,6 +3539,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-06T07:36:37Z",
+  "updated": "2026-12-06T17:53:10Z",
   "since": "Week 3, 2026"
 }

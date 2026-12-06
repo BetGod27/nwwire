@@ -3191,10 +3191,10 @@
           "key": "away",
           "teamId": "4",
           "oppAbbr": "CLE",
-          "ml": -356,
+          "ml": -330,
           "model": 0.872,
-          "market": 0.7503558524033723,
-          "edge": 0.12164414759662767,
+          "market": 0.7379806227530314,
+          "edge": 0.13401937724696855,
           "steam": true
         },
         {
@@ -3226,10 +3226,10 @@
           "key": "away",
           "teamId": "8",
           "oppAbbr": "ATL",
-          "ml": -317,
+          "ml": -326,
           "model": 0.8029999999999999,
-          "market": 0.7290765212645695,
-          "edge": 0.07392347873543048,
+          "market": 0.7336834208552138,
+          "edge": 0.06931657914478617,
           "steam": true
         },
         {
@@ -3261,14 +3261,14 @@
           "key": "home",
           "teamId": "27",
           "oppAbbr": "LAC",
-          "ml": -299,
+          "ml": -297,
           "model": 0.7559999999999999,
-          "market": 0.7199154832686354,
-          "edge": 0.03608451673136448,
+          "market": 0.7189858006427227,
+          "edge": 0.03701419935727723,
           "steam": true
         }
       ],
-      "odds": "+125"
+      "odds": "+128"
     },
     "prop": {
       "legs": [
@@ -3305,7 +3305,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 159.5,
+          "line": 158.5,
           "open": 186.5,
           "games": [
             {
@@ -3341,9 +3341,9 @@
           "side": "under",
           "hits": 7,
           "hitRate": 1.0,
-          "move": -27.0,
+          "move": -28.0,
           "moveAgrees": 1,
-          "edge": 0.8710255261979399,
+          "edge": 0.8702118071203244,
           "name": "Mason Rudolph",
           "pos": "QB",
           "teamAbbr": "PIT",
@@ -3477,7 +3477,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 176.5,
+          "line": 182.5,
           "open": 215.5,
           "games": [
             {
@@ -3505,9 +3505,9 @@
           "side": "under",
           "hits": 4,
           "hitRate": 0.8,
-          "move": -39.0,
+          "move": -33.0,
           "moveAgrees": 1,
-          "edge": 0.6611898016997168,
+          "edge": 0.6723287671232877,
           "name": "Shedeur Sanders",
           "pos": "QB",
           "teamAbbr": "CLE",
@@ -3532,6 +3532,6 @@
       "units": 6.83
     }
   },
-  "updated": "2026-12-05T18:01:13Z",
+  "updated": "2026-12-06T00:07:31Z",
   "since": "Week 3, 2026"
 }

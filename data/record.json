@@ -3196,7 +3196,8 @@
           "market": 0.7351612400685464,
           "edge": 0.13683875993145356,
           "steam": true,
-          "result": null
+          "result": "loss",
+          "final": "10-27"
         },
         {
           "ev": {
@@ -3232,7 +3233,8 @@
           "market": 0.7496360347641947,
           "edge": 0.08736396523580536,
           "steam": true,
-          "result": null
+          "result": "win",
+          "final": "33-23"
         },
         {
           "ev": {
@@ -3268,10 +3270,13 @@
           "market": 0.731585758030006,
           "edge": 0.07141424196999391,
           "steam": true,
-          "result": null
+          "result": "win",
+          "final": "20-12"
         }
       ],
-      "odds": "+120"
+      "odds": "+120",
+      "result": "loss",
+      "units": -1.0
     },
     "prop": {
       "legs": [
@@ -3447,7 +3452,8 @@
           "teamAbbr": "CHI",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685504.png",
           "score": 0.8436363636363636,
-          "result": null
+          "result": "win",
+          "actual": 0.0
         },
         {
           "ev": {
@@ -3518,10 +3524,13 @@
           "teamAbbr": "CLE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432762.png",
           "score": 0.7999999999999999,
-          "result": null
+          "result": "loss",
+          "actual": 209.0
         }
       ],
-      "odds": "+596"
+      "odds": "+596",
+      "result": "loss",
+      "units": -1.0
     },
     "locked": true,
     "lockAt": "2026-12-06T14:00:00Z",
@@ -3530,15 +3539,15 @@
   "totals": {
     "game": {
       "w": 5,
-      "l": 5,
-      "units": 2.6
+      "l": 6,
+      "units": 1.6
     },
     "prop": {
       "w": 3,
-      "l": 6,
-      "units": 6.83
+      "l": 7,
+      "units": 5.83
     }
   },
-  "updated": "2026-12-06T17:53:10Z",
+  "updated": "2026-12-07T00:14:31Z",
   "since": "Week 3, 2026"
 }

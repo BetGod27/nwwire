@@ -3357,7 +3357,8 @@
           "teamAbbr": "PIT",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
           "score": 0.88,
-          "result": null
+          "result": "loss",
+          "actual": 286.0
         },
         {
           "ev": {
@@ -3548,6 +3549,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-07T00:14:31Z",
+  "updated": "2026-12-07T08:32:44Z",
   "since": "Week 3, 2026"
 }

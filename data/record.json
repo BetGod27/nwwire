@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "24",
           "oppAbbr": "LV",
-          "ml": 134,
+          "ml": 130,
           "model": 0.621,
-          "market": 0.4104205622286312,
-          "edge": 0.21057943777136878,
+          "market": 0.4176257809930944,
+          "edge": 0.2033742190069056,
           "steam": false
         },
         {
@@ -3608,10 +3608,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "BAL",
-          "ml": 117,
+          "ml": 118,
           "model": 0.613,
-          "market": 0.44207683628359506,
-          "edge": 0.17092316371640492,
+          "market": 0.4409431386295709,
+          "edge": 0.17205686137042908,
           "steam": true
         },
         {
@@ -3643,98 +3643,78 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "NYJ",
-          "ml": -153,
+          "ml": -157,
           "model": 0.7040000000000001,
-          "market": 0.5806884664467905,
-          "edge": 0.12331153355320956,
+          "market": 0.5863112484708004,
+          "edge": 0.11768875152919966,
           "steam": false
         }
       ],
-      "odds": "+740"
+      "odds": "+721"
     },
     "prop": {
       "legs": [
         {
           "ev": {
-            "id": "401873118",
-            "date": "2026-12-13T21:05Z",
-            "shortName": "LAC @ LV",
+            "id": "401873110",
+            "date": "2026-12-13T18:00Z",
+            "shortName": "ATL @ CLE",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "13",
-                      "abbreviation": "LV"
+                      "id": "5",
+                      "abbreviation": "CLE"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "24",
-                      "abbreviation": "LAC"
+                      "id": "1",
+                      "abbreviation": "ATL"
                     }
                   }
                 ]
               }
             ]
           },
-          "ath": "4432665",
-          "type": "Total Receiving Yards (incl. overtime)",
+          "ath": "14012",
+          "type": "Total Passing Yards (incl. overtime)",
           "t": {
-            "stat": "receivingYards",
-            "label": "receiving yards",
-            "min": 30
+            "stat": "passingYards",
+            "label": "passing yards",
+            "min": 150
           },
-          "line": 65.5,
-          "open": 58.5,
+          "line": 167.5,
+          "open": 190.5,
           "games": [
             {
-              "v": 18.0,
-              "opp": "SEA"
+              "v": 253.0,
+              "opp": "DET"
             },
             {
-              "v": 111.0,
-              "opp": "SF"
-            },
-            {
-              "v": 92.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 73.0,
+              "v": 0.0,
               "opp": "LAR"
             },
             {
-              "v": 70.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 110.0,
-              "opp": "NE"
-            },
-            {
-              "v": 86.0,
-              "opp": "KC"
-            },
-            {
-              "v": 116.0,
-              "opp": "NO"
+              "v": 0.0,
+              "opp": "CHI"
             }
           ],
-          "avg": 84.5,
-          "side": "over",
-          "hits": 7,
-          "hitRate": 0.875,
-          "move": 7.0,
+          "avg": 84.33333333333333,
+          "side": "under",
+          "hits": 2,
+          "hitRate": 0.6666666666666666,
+          "move": -23.0,
           "moveAgrees": 1,
-          "edge": 0.2900763358778626,
-          "name": "Brock Bowers",
-          "pos": "TE",
-          "teamAbbr": "LV",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png",
-          "score": 0.5200763358778626
+          "edge": 0.4965174129353234,
+          "name": "Andy Dalton",
+          "pos": "QB",
+          "teamAbbr": "ATL",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14012.png",
+          "score": 0.64318407960199
         },
         {
           "ev": {
@@ -3852,6 +3832,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-10T03:04:04Z",
+  "updated": "2026-12-10T18:14:21Z",
   "since": "Week 3, 2026"
 }

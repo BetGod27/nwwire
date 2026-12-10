@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "24",
           "oppAbbr": "LV",
-          "ml": 135,
+          "ml": 134,
           "model": 0.621,
-          "market": 0.40822710565418,
-          "edge": 0.21277289434581997,
+          "market": 0.4104205622286312,
+          "edge": 0.21057943777136878,
           "steam": false
         },
         {
@@ -3608,10 +3608,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "BAL",
-          "ml": 115,
+          "ml": 117,
           "model": 0.613,
-          "market": 0.4466313398940197,
-          "edge": 0.16636866010598028,
+          "market": 0.44207683628359506,
+          "edge": 0.17092316371640492,
           "steam": true
         },
         {
@@ -3645,113 +3645,15 @@
           "oppAbbr": "NYJ",
           "ml": -153,
           "model": 0.7040000000000001,
-          "market": 0.5817490494296578,
-          "edge": 0.1222509505703423,
+          "market": 0.5806884664467905,
+          "edge": 0.12331153355320956,
           "steam": false
         }
       ],
-      "odds": "+735"
+      "odds": "+740"
     },
     "prop": {
       "legs": [
-        {
-          "ev": {
-            "id": "401873119",
-            "date": "2026-12-13T18:00Z",
-            "shortName": "KC @ CIN",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "4",
-                      "abbreviation": "CIN"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "12",
-                      "abbreviation": "KC"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "15847",
-          "type": "Total Receiving Yards (incl. overtime)",
-          "t": {
-            "stat": "receivingYards",
-            "label": "receiving yards",
-            "min": 30
-          },
-          "line": 45.5,
-          "open": 42.5,
-          "games": [
-            {
-              "v": 14.0,
-              "opp": "LAR"
-            },
-            {
-              "v": 71.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 74.0,
-              "opp": "ARI"
-            },
-            {
-              "v": 30.0,
-              "opp": "ATL"
-            },
-            {
-              "v": 72.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 67.0,
-              "opp": "DEN"
-            },
-            {
-              "v": 44.0,
-              "opp": "SEA"
-            },
-            {
-              "v": 53.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 15.0,
-              "opp": "LV"
-            },
-            {
-              "v": 59.0,
-              "opp": "MIA"
-            },
-            {
-              "v": 101.0,
-              "opp": "IND"
-            },
-            {
-              "v": 71.0,
-              "opp": "DEN"
-            }
-          ],
-          "avg": 55.916666666666664,
-          "side": "over",
-          "hits": 8,
-          "hitRate": 0.6666666666666666,
-          "move": 3.0,
-          "moveAgrees": 1,
-          "edge": 0.22893772893772887,
-          "name": "Travis Kelce",
-          "pos": "TE",
-          "teamAbbr": "KC",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png",
-          "score": 0.37560439560439557
-        },
         {
           "ev": {
             "id": "401873118",
@@ -3778,158 +3680,162 @@
               }
             ]
           },
-          "ath": "4890973",
-          "type": "Total Rushing Yards (incl. overtime)",
+          "ath": "4432665",
+          "type": "Total Receiving Yards (incl. overtime)",
           "t": {
-            "stat": "rushingYards",
-            "label": "rushing yards",
+            "stat": "receivingYards",
+            "label": "receiving yards",
             "min": 30
           },
-          "line": 51.5,
-          "open": 53.5,
+          "line": 65.5,
+          "open": 58.5,
           "games": [
-            {
-              "v": 42.0,
-              "opp": "CLE"
-            },
-            {
-              "v": 79.0,
-              "opp": "DEN"
-            },
             {
               "v": 18.0,
               "opp": "SEA"
             },
             {
-              "v": 25.0,
+              "v": 111.0,
               "opp": "SF"
             },
             {
-              "v": 9.0,
+              "v": 92.0,
               "opp": "NYJ"
             },
             {
-              "v": 15.0,
+              "v": 73.0,
               "opp": "LAR"
             },
             {
-              "v": 22.0,
+              "v": 70.0,
               "opp": "BUF"
             },
             {
-              "v": 27.0,
+              "v": 110.0,
               "opp": "NE"
             },
             {
-              "v": 58.0,
+              "v": 86.0,
               "opp": "KC"
             },
             {
-              "v": 56.0,
+              "v": 116.0,
               "opp": "NO"
-            },
-            {
-              "v": 48.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 102.0,
-              "opp": "MIA"
             }
           ],
-          "avg": 41.75,
-          "side": "under",
-          "hits": 8,
-          "hitRate": 0.6666666666666666,
-          "move": -2.0,
+          "avg": 84.5,
+          "side": "over",
+          "hits": 7,
+          "hitRate": 0.875,
+          "move": 7.0,
           "moveAgrees": 1,
-          "edge": 0.18932038834951456,
-          "name": "Ashton Jeanty",
-          "pos": "RB",
+          "edge": 0.2900763358778626,
+          "name": "Brock Bowers",
+          "pos": "TE",
           "teamAbbr": "LV",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
-          "score": 0.33598705501618126
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png",
+          "score": 0.5200763358778626
         },
         {
           "ev": {
-            "id": "401873112",
+            "id": "401873115",
             "date": "2026-12-13T18:00Z",
-            "shortName": "DEN @ NYJ",
+            "shortName": "NO @ CAR",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "20",
-                      "abbreviation": "NYJ"
+                      "id": "29",
+                      "abbreviation": "CAR"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "7",
-                      "abbreviation": "DEN"
+                      "id": "18",
+                      "abbreviation": "NO"
                     }
                   }
                 ]
               }
             ]
           },
-          "ath": "4702555",
-          "type": "Total Rushing Yards (incl. overtime)",
+          "ath": "4361370",
+          "type": "Total Receptions (incl. overtime)",
           "t": {
-            "stat": "rushingYards",
-            "label": "rushing yards",
-            "min": 30
+            "stat": "receptions",
+            "label": "receptions",
+            "min": 2.5
           },
-          "line": 71.5,
-          "open": 74.5,
+          "line": 5.5,
+          "open": 4.5,
           "games": [
             {
-              "v": 90.0,
-              "opp": "MIA"
+              "v": 1.0,
+              "opp": "GB"
             },
             {
-              "v": 26.0,
-              "opp": "PIT"
+              "v": 7.0,
+              "opp": "CIN"
             },
             {
-              "v": 111.0,
-              "opp": "LV"
+              "v": 9.0,
+              "opp": "CHI"
             },
             {
-              "v": 57.0,
+              "v": 3.0,
               "opp": "CAR"
             },
             {
-              "v": 41.0,
-              "opp": "KC"
+              "v": 7.0,
+              "opp": "CLE"
             },
             {
-              "v": 54.0,
-              "opp": "ARI"
+              "v": 6.0,
+              "opp": "PIT"
             },
             {
-              "v": 39.0,
-              "opp": "JAX"
+              "v": 4.0,
+              "opp": "NYG"
+            },
+            {
+              "v": 4.0,
+              "opp": "MIN"
+            },
+            {
+              "v": 8.0,
+              "opp": "ATL"
+            },
+            {
+              "v": 9.0,
+              "opp": "LV"
+            },
+            {
+              "v": 8.0,
+              "opp": "BAL"
+            },
+            {
+              "v": 10.0,
+              "opp": "DET"
             }
           ],
-          "avg": 59.714285714285715,
-          "side": "under",
-          "hits": 5,
-          "hitRate": 0.7142857142857143,
-          "move": -3.0,
+          "avg": 6.333333333333333,
+          "side": "over",
+          "hits": 8,
+          "hitRate": 0.6666666666666666,
+          "move": 1.0,
           "moveAgrees": 1,
-          "edge": 0.16483516483516483,
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "teamAbbr": "DEN",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png",
-          "score": 0.33054945054945056
+          "edge": 0.15151515151515146,
+          "name": "Chris Olave",
+          "pos": "WR",
+          "teamAbbr": "NO",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361370.png",
+          "score": 0.2981818181818181
         }
       ],
-      "odds": "+596"
+      "odds": "+264"
     },
     "locked": false,
     "lockAt": "2026-12-13T14:00:00Z"
@@ -3946,6 +3852,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-09T11:25:51Z",
+  "updated": "2026-12-10T03:04:04Z",
   "since": "Week 3, 2026"
 }

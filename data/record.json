@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "24",
           "oppAbbr": "LV",
-          "ml": 130,
-          "model": 0.621,
-          "market": 0.4176257809930944,
-          "edge": 0.2033742190069056,
+          "ml": 145,
+          "model": 0.613,
+          "market": 0.3922699740409576,
+          "edge": 0.2207300259590424,
           "steam": false
         },
         {
@@ -3608,10 +3608,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "BAL",
-          "ml": 118,
+          "ml": 117,
           "model": 0.613,
-          "market": 0.4409431386295709,
-          "edge": 0.17205686137042908,
+          "market": 0.44207683628359506,
+          "edge": 0.17092316371640492,
           "steam": true
         },
         {
@@ -3643,14 +3643,14 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "NYJ",
-          "ml": -157,
-          "model": 0.7040000000000001,
-          "market": 0.5863112484708004,
-          "edge": 0.11768875152919966,
+          "ml": -156,
+          "model": 0.7090000000000001,
+          "market": 0.5846583165682393,
+          "edge": 0.12434168343176077,
           "steam": false
         }
       ],
-      "odds": "+721"
+      "odds": "+772"
     },
     "prop": {
       "legs": [
@@ -3687,7 +3687,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 167.5,
+          "line": 168.5,
           "open": 190.5,
           "games": [
             {
@@ -3707,14 +3707,96 @@
           "side": "under",
           "hits": 2,
           "hitRate": 0.6666666666666666,
-          "move": -23.0,
+          "move": -22.0,
           "moveAgrees": 1,
-          "edge": 0.4965174129353234,
+          "edge": 0.49950544015825915,
           "name": "Andy Dalton",
           "pos": "QB",
           "teamAbbr": "ATL",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14012.png",
-          "score": 0.64318407960199
+          "score": 0.6461721068249258
+        },
+        {
+          "ev": {
+            "id": "401873112",
+            "date": "2026-12-13T18:00Z",
+            "shortName": "DEN @ NYJ",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "20",
+                      "abbreviation": "NYJ"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "7",
+                      "abbreviation": "DEN"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4600981",
+          "type": "Total Receiving Yards (incl. overtime)",
+          "t": {
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
+          },
+          "line": 34.5,
+          "open": 29.5,
+          "games": [
+            {
+              "v": 115.0,
+              "opp": "MIA"
+            },
+            {
+              "v": 42.0,
+              "opp": "PIT"
+            },
+            {
+              "v": 32.0,
+              "opp": "LV"
+            },
+            {
+              "v": 56.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 47.0,
+              "opp": "SF"
+            },
+            {
+              "v": 44.0,
+              "opp": "LAR"
+            },
+            {
+              "v": 0.0,
+              "opp": "JAX"
+            },
+            {
+              "v": 42.0,
+              "opp": "KC"
+            }
+          ],
+          "avg": 47.25,
+          "side": "over",
+          "hits": 6,
+          "hitRate": 0.75,
+          "move": 5.0,
+          "moveAgrees": 1,
+          "edge": 0.3695652173913043,
+          "name": "Pat Bryant",
+          "pos": "WR",
+          "teamAbbr": "DEN",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
+          "score": 0.5495652173913043
         },
         {
           "ev": {
@@ -3815,7 +3897,7 @@
           "score": 0.2981818181818181
         }
       ],
-      "odds": "+264"
+      "odds": "+596"
     },
     "locked": false,
     "lockAt": "2026-12-13T14:00:00Z"
@@ -3832,6 +3914,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-10T18:14:21Z",
+  "updated": "2026-12-11T09:16:59Z",
   "since": "Week 3, 2026"
 }

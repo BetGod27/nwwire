@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "24",
           "oppAbbr": "LV",
-          "ml": 144,
+          "ml": 146,
           "model": 0.613,
-          "market": 0.3942757009345795,
-          "edge": 0.2187242990654205,
+          "market": 0.390291151501339,
+          "edge": 0.22270884849866102,
           "steam": false
         },
         {
@@ -3608,10 +3608,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "BAL",
-          "ml": 116,
+          "ml": 115,
           "model": 0.613,
-          "market": 0.44471965773474437,
-          "edge": 0.16828034226525562,
+          "market": 0.4466313398940197,
+          "edge": 0.16636866010598028,
           "steam": true
         },
         {
@@ -3643,14 +3643,14 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "NYJ",
-          "ml": -158,
+          "ml": -164,
           "model": 0.7090000000000001,
-          "market": 0.5879515763247836,
-          "edge": 0.12104842367521651,
+          "market": 0.5965276928719893,
+          "edge": 0.11247230712801082,
           "steam": false
         }
       ],
-      "odds": "+761"
+      "odds": "+751"
     },
     "prop": {
       "legs": [
@@ -3687,7 +3687,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 35.5,
+          "line": 38.5,
           "open": 29.5,
           "games": [
             {
@@ -3727,14 +3727,14 @@
           "side": "over",
           "hits": 6,
           "hitRate": 0.75,
-          "move": 6.0,
+          "move": 9.0,
           "moveAgrees": 1,
-          "edge": 0.33098591549295775,
+          "edge": 0.22727272727272727,
           "name": "Pat Bryant",
           "pos": "WR",
           "teamAbbr": "DEN",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
-          "score": 0.5109859154929577
+          "score": 0.4072727272727273
         },
         {
           "ev": {
@@ -3852,6 +3852,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-12T05:53:03Z",
+  "updated": "2026-12-12T22:12:48Z",
   "since": "Week 3, 2026"
 }

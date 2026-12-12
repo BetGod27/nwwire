@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "24",
           "oppAbbr": "LV",
-          "ml": 145,
+          "ml": 144,
           "model": 0.613,
-          "market": 0.3922699740409576,
-          "edge": 0.2207300259590424,
+          "market": 0.3942757009345795,
+          "edge": 0.2187242990654205,
           "steam": false
         },
         {
@@ -3608,10 +3608,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "BAL",
-          "ml": 117,
+          "ml": 116,
           "model": 0.613,
-          "market": 0.44207683628359506,
-          "edge": 0.17092316371640492,
+          "market": 0.44471965773474437,
+          "edge": 0.16828034226525562,
           "steam": true
         },
         {
@@ -3643,79 +3643,17 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "NYJ",
-          "ml": -156,
+          "ml": -158,
           "model": 0.7090000000000001,
-          "market": 0.5846583165682393,
-          "edge": 0.12434168343176077,
+          "market": 0.5879515763247836,
+          "edge": 0.12104842367521651,
           "steam": false
         }
       ],
-      "odds": "+772"
+      "odds": "+761"
     },
     "prop": {
       "legs": [
-        {
-          "ev": {
-            "id": "401873110",
-            "date": "2026-12-13T18:00Z",
-            "shortName": "ATL @ CLE",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "5",
-                      "abbreviation": "CLE"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "1",
-                      "abbreviation": "ATL"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "14012",
-          "type": "Total Passing Yards (incl. overtime)",
-          "t": {
-            "stat": "passingYards",
-            "label": "passing yards",
-            "min": 150
-          },
-          "line": 168.5,
-          "open": 190.5,
-          "games": [
-            {
-              "v": 253.0,
-              "opp": "DET"
-            },
-            {
-              "v": 0.0,
-              "opp": "LAR"
-            },
-            {
-              "v": 0.0,
-              "opp": "CHI"
-            }
-          ],
-          "avg": 84.33333333333333,
-          "side": "under",
-          "hits": 2,
-          "hitRate": 0.6666666666666666,
-          "move": -22.0,
-          "moveAgrees": 1,
-          "edge": 0.49950544015825915,
-          "name": "Andy Dalton",
-          "pos": "QB",
-          "teamAbbr": "ATL",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14012.png",
-          "score": 0.6461721068249258
-        },
         {
           "ev": {
             "id": "401873112",
@@ -3749,7 +3687,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 34.5,
+          "line": 35.5,
           "open": 29.5,
           "games": [
             {
@@ -3789,14 +3727,14 @@
           "side": "over",
           "hits": 6,
           "hitRate": 0.75,
-          "move": 5.0,
+          "move": 6.0,
           "moveAgrees": 1,
-          "edge": 0.3695652173913043,
+          "edge": 0.33098591549295775,
           "name": "Pat Bryant",
           "pos": "WR",
           "teamAbbr": "DEN",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
-          "score": 0.5495652173913043
+          "score": 0.5109859154929577
         },
         {
           "ev": {
@@ -3897,7 +3835,7 @@
           "score": 0.2981818181818181
         }
       ],
-      "odds": "+596"
+      "odds": "+264"
     },
     "locked": false,
     "lockAt": "2026-12-13T14:00:00Z"
@@ -3914,6 +3852,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-11T09:16:59Z",
+  "updated": "2026-12-12T05:53:03Z",
   "since": "Week 3, 2026"
 }

@@ -3546,41 +3546,6 @@
       "legs": [
         {
           "ev": {
-            "id": "401873118",
-            "date": "2026-12-13T21:05Z",
-            "shortName": "LAC @ LV",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "13",
-                      "abbreviation": "LV"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "24",
-                      "abbreviation": "LAC"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "key": "away",
-          "teamId": "24",
-          "oppAbbr": "LV",
-          "ml": 146,
-          "model": 0.613,
-          "market": 0.390291151501339,
-          "edge": 0.22270884849866102,
-          "steam": false
-        },
-        {
-          "ev": {
             "id": "401873116",
             "date": "2026-12-13T18:00Z",
             "shortName": "TB @ BAL",
@@ -3608,11 +3573,46 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "BAL",
-          "ml": 115,
-          "model": 0.613,
-          "market": 0.4466313398940197,
-          "edge": 0.16636866010598028,
+          "ml": 113,
+          "model": 0.682,
+          "market": 0.4512967518255245,
+          "edge": 0.23070324817447557,
           "steam": true
+        },
+        {
+          "ev": {
+            "id": "401873118",
+            "date": "2026-12-13T21:05Z",
+            "shortName": "LAC @ LV",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "13",
+                      "abbreviation": "LV"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "24",
+                      "abbreviation": "LAC"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "key": "away",
+          "teamId": "24",
+          "oppAbbr": "LV",
+          "ml": 144,
+          "model": 0.613,
+          "market": 0.39324543141337037,
+          "edge": 0.21975456858662962,
+          "steam": false
         },
         {
           "ev": {
@@ -3643,14 +3643,14 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "NYJ",
-          "ml": -164,
+          "ml": -161,
           "model": 0.7090000000000001,
-          "market": 0.5965276928719893,
-          "edge": 0.11247230712801082,
+          "market": 0.5927983025461807,
+          "edge": 0.11620169745381936,
           "steam": false
         }
       ],
-      "odds": "+751"
+      "odds": "+743"
     },
     "prop": {
       "legs": [
@@ -3687,7 +3687,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 38.5,
+          "line": 36.5,
           "open": 29.5,
           "games": [
             {
@@ -3727,14 +3727,14 @@
           "side": "over",
           "hits": 6,
           "hitRate": 0.75,
-          "move": 9.0,
+          "move": 7.0,
           "moveAgrees": 1,
-          "edge": 0.22727272727272727,
+          "edge": 0.2945205479452055,
           "name": "Pat Bryant",
           "pos": "WR",
           "teamAbbr": "DEN",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
-          "score": 0.4072727272727273
+          "score": 0.47452054794520554
         },
         {
           "ev": {
@@ -3852,6 +3852,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-12T22:12:48Z",
+  "updated": "2026-12-13T13:29:29Z",
   "since": "Week 3, 2026"
 }

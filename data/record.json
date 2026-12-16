@@ -3538,23 +3538,409 @@
     }
   ],
   "current": {
-    "key": "2026-2-14",
+    "key": "2026-2-15",
     "season": 2026,
-    "week": 14,
-    "label": "Week 14",
+    "week": 15,
+    "label": "Week 15",
     "game": {
       "legs": [
-
+        {
+          "ev": {
+            "id": "401873137",
+            "date": "2026-12-20T21:25Z",
+            "shortName": "DEN @ LV",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "13",
+                      "abbreviation": "LV"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "7",
+                      "abbreviation": "DEN"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "key": "away",
+          "teamId": "7",
+          "oppAbbr": "LV",
+          "ml": -281,
+          "model": 0.826,
+          "market": 0.7087823893602385,
+          "edge": 0.11721761063976144,
+          "steam": true
+        },
+        {
+          "ev": {
+            "id": "401873127",
+            "date": "2026-12-20T18:00Z",
+            "shortName": "ATL @ WSH",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "28",
+                      "abbreviation": "WSH"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "1",
+                      "abbreviation": "ATL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "key": "home",
+          "teamId": "28",
+          "oppAbbr": "ATL",
+          "ml": -238,
+          "model": 0.777,
+          "market": 0.6765116857760848,
+          "edge": 0.10048831422391524,
+          "steam": true
+        },
+        {
+          "ev": {
+            "id": "401873128",
+            "date": "2026-12-20T18:00Z",
+            "shortName": "BAL @ PIT",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "23",
+                      "abbreviation": "PIT"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "33",
+                      "abbreviation": "BAL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "key": "home",
+          "teamId": "23",
+          "oppAbbr": "BAL",
+          "ml": -136,
+          "model": 0.675,
+          "market": 0.5533686601059804,
+          "edge": 0.12163133989401964,
+          "steam": true
+        }
       ],
-      "odds": null
+      "odds": "+234"
     },
     "prop": {
       "legs": [
-
+        {
+          "ev": {
+            "id": "401873138",
+            "date": "2026-12-21T01:20Z",
+            "shortName": "DET @ MIN",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "16",
+                      "abbreviation": "MIN"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "8",
+                      "abbreviation": "DET"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "3042519",
+          "type": "Total Rushing Yards (incl. overtime)",
+          "t": {
+            "stat": "rushingYards",
+            "label": "rushing yards",
+            "min": 30
+          },
+          "line": 33.5,
+          "open": 32.5,
+          "games": [
+            {
+              "v": 34.0,
+              "opp": "NE"
+            },
+            {
+              "v": 56.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 40.0,
+              "opp": "ATL"
+            },
+            {
+              "v": 30.0,
+              "opp": "SF"
+            },
+            {
+              "v": 47.0,
+              "opp": "GB"
+            },
+            {
+              "v": 16.0,
+              "opp": "BUF"
+            },
+            {
+              "v": 22.0,
+              "opp": "DET"
+            },
+            {
+              "v": 26.0,
+              "opp": "IND"
+            },
+            {
+              "v": 113.0,
+              "opp": "NO"
+            },
+            {
+              "v": 94.0,
+              "opp": "MIA"
+            },
+            {
+              "v": 58.0,
+              "opp": "TB"
+            },
+            {
+              "v": 105.0,
+              "opp": "CHI"
+            },
+            {
+              "v": 40.0,
+              "opp": "GB"
+            }
+          ],
+          "avg": 52.38461538461539,
+          "side": "over",
+          "hits": 9,
+          "hitRate": 0.6923076923076923,
+          "move": 1.0,
+          "moveAgrees": 1,
+          "edge": 0.563719862227325,
+          "name": "Aaron Jones Sr.",
+          "pos": "RB",
+          "teamAbbr": "MIN",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042519.png",
+          "score": 0.7206429391504018
+        },
+        {
+          "ev": {
+            "id": "401873136",
+            "date": "2026-12-20T21:25Z",
+            "shortName": "DAL @ LAR",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "14",
+                      "abbreviation": "LAR"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "6",
+                      "abbreviation": "DAL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4430737",
+          "type": "Total Rushing Yards (incl. overtime)",
+          "t": {
+            "stat": "rushingYards",
+            "label": "rushing yards",
+            "min": 30
+          },
+          "line": 37.5,
+          "open": 36.5,
+          "games": [
+            {
+              "v": 35.0,
+              "opp": "SF"
+            },
+            {
+              "v": 14.0,
+              "opp": "KC"
+            },
+            {
+              "v": 46.0,
+              "opp": "GB"
+            },
+            {
+              "v": 23.0,
+              "opp": "ARI"
+            },
+            {
+              "v": 45.0,
+              "opp": "WSH"
+            },
+            {
+              "v": 56.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 99.0,
+              "opp": "LV"
+            },
+            {
+              "v": 50.0,
+              "opp": "ARI"
+            },
+            {
+              "v": 49.0,
+              "opp": "BUF"
+            },
+            {
+              "v": 80.0,
+              "opp": "PHI"
+            },
+            {
+              "v": 88.0,
+              "opp": "DEN"
+            },
+            {
+              "v": 85.0,
+              "opp": "NYG"
+            },
+            {
+              "v": 41.0,
+              "opp": "SF"
+            }
+          ],
+          "avg": 54.69230769230769,
+          "side": "over",
+          "hits": 10,
+          "hitRate": 0.7692307692307693,
+          "move": 1.0,
+          "moveAgrees": 1,
+          "edge": 0.4584615384615385,
+          "name": "Kyren Williams",
+          "pos": "RB",
+          "teamAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
+          "score": 0.6461538461538462
+        },
+        {
+          "ev": {
+            "id": "401873137",
+            "date": "2026-12-20T21:25Z",
+            "shortName": "DEN @ LV",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "13",
+                      "abbreviation": "LV"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "7",
+                      "abbreviation": "DEN"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4837248",
+          "type": "Total Passing Yards (incl. overtime)",
+          "t": {
+            "stat": "passingYards",
+            "label": "passing yards",
+            "min": 150
+          },
+          "line": 185.5,
+          "open": 190.5,
+          "games": [
+            {
+              "v": 211.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 174.0,
+              "opp": "CLE"
+            },
+            {
+              "v": 267.0,
+              "opp": "DEN"
+            },
+            {
+              "v": 143.0,
+              "opp": "SEA"
+            },
+            {
+              "v": 48.0,
+              "opp": "NE"
+            },
+            {
+              "v": 0.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 0.0,
+              "opp": "MIA"
+            }
+          ],
+          "avg": 120.42857142857143,
+          "side": "under",
+          "hits": 5,
+          "hitRate": 0.7142857142857143,
+          "move": -5.0,
+          "moveAgrees": 1,
+          "edge": 0.3507893723527147,
+          "name": "Fernando Mendoza",
+          "pos": "QB",
+          "teamAbbr": "LV",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4837248.png",
+          "score": 0.5165036580670004
+        }
       ],
-      "odds": null
+      "odds": "+596"
     },
-    "locked": false
+    "locked": false,
+    "lockAt": "2026-12-20T14:00:00Z"
   },
   "totals": {
     "game": {
@@ -3568,6 +3954,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-15T23:09:42Z",
+  "updated": "2026-12-16T11:45:01Z",
   "since": "Week 3, 2026"
 }

@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "LV",
-          "ml": -281,
+          "ml": -323,
           "model": 0.826,
-          "market": 0.7087823893602385,
-          "edge": 0.11721761063976144,
+          "market": 0.7337998653266458,
+          "edge": 0.0922001346733542,
           "steam": true
         },
         {
@@ -3608,10 +3608,10 @@
           "key": "home",
           "teamId": "28",
           "oppAbbr": "ATL",
-          "ml": -238,
+          "ml": -243,
           "model": 0.777,
-          "market": 0.6765116857760848,
-          "edge": 0.10048831422391524,
+          "market": 0.6807609616261645,
+          "edge": 0.09623903837383552,
           "steam": true
         },
         {
@@ -3643,14 +3643,14 @@
           "key": "home",
           "teamId": "23",
           "oppAbbr": "BAL",
-          "ml": -136,
+          "ml": -138,
           "model": 0.675,
-          "market": 0.5533686601059804,
-          "edge": 0.12163133989401964,
+          "market": 0.55603641247575,
+          "edge": 0.11896358752425007,
           "steam": true
         }
       ],
-      "odds": "+234"
+      "odds": "+219"
     },
     "prop": {
       "legs": [
@@ -3891,7 +3891,7 @@
             "label": "passing yards",
             "min": 150
           },
-          "line": 185.5,
+          "line": 183.5,
           "open": 190.5,
           "games": [
             {
@@ -3927,14 +3927,14 @@
           "side": "under",
           "hits": 5,
           "hitRate": 0.7142857142857143,
-          "move": -5.0,
+          "move": -7.0,
           "moveAgrees": 1,
-          "edge": 0.3507893723527147,
+          "edge": 0.3437135072012456,
           "name": "Fernando Mendoza",
           "pos": "QB",
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4837248.png",
-          "score": 0.5165036580670004
+          "score": 0.5094277929155313
         }
       ],
       "odds": "+596"
@@ -3954,6 +3954,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-16T11:45:01Z",
+  "updated": "2026-12-16T21:05:03Z",
   "since": "Week 3, 2026"
 }

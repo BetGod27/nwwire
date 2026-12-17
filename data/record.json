@@ -3575,8 +3575,8 @@
           "oppAbbr": "LV",
           "ml": -323,
           "model": 0.826,
-          "market": 0.7337998653266458,
-          "edge": 0.0922001346733542,
+          "market": 0.7343398691168527,
+          "edge": 0.09166013088314728,
           "steam": true
         },
         {
@@ -3643,221 +3643,17 @@
           "key": "home",
           "teamId": "23",
           "oppAbbr": "BAL",
-          "ml": -138,
+          "ml": -137,
           "model": 0.675,
-          "market": 0.55603641247575,
-          "edge": 0.11896358752425007,
+          "market": 0.5552803422652556,
+          "edge": 0.11971965773474447,
           "steam": true
         }
       ],
-      "odds": "+219"
+      "odds": "+220"
     },
     "prop": {
       "legs": [
-        {
-          "ev": {
-            "id": "401873138",
-            "date": "2026-12-21T01:20Z",
-            "shortName": "DET @ MIN",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "16",
-                      "abbreviation": "MIN"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "8",
-                      "abbreviation": "DET"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "3042519",
-          "type": "Total Rushing Yards (incl. overtime)",
-          "t": {
-            "stat": "rushingYards",
-            "label": "rushing yards",
-            "min": 30
-          },
-          "line": 33.5,
-          "open": 32.5,
-          "games": [
-            {
-              "v": 34.0,
-              "opp": "NE"
-            },
-            {
-              "v": 56.0,
-              "opp": "CAR"
-            },
-            {
-              "v": 40.0,
-              "opp": "ATL"
-            },
-            {
-              "v": 30.0,
-              "opp": "SF"
-            },
-            {
-              "v": 47.0,
-              "opp": "GB"
-            },
-            {
-              "v": 16.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 22.0,
-              "opp": "DET"
-            },
-            {
-              "v": 26.0,
-              "opp": "IND"
-            },
-            {
-              "v": 113.0,
-              "opp": "NO"
-            },
-            {
-              "v": 94.0,
-              "opp": "MIA"
-            },
-            {
-              "v": 58.0,
-              "opp": "TB"
-            },
-            {
-              "v": 105.0,
-              "opp": "CHI"
-            },
-            {
-              "v": 40.0,
-              "opp": "GB"
-            }
-          ],
-          "avg": 52.38461538461539,
-          "side": "over",
-          "hits": 9,
-          "hitRate": 0.6923076923076923,
-          "move": 1.0,
-          "moveAgrees": 1,
-          "edge": 0.563719862227325,
-          "name": "Aaron Jones Sr.",
-          "pos": "RB",
-          "teamAbbr": "MIN",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042519.png",
-          "score": 0.7206429391504018
-        },
-        {
-          "ev": {
-            "id": "401873136",
-            "date": "2026-12-20T21:25Z",
-            "shortName": "DAL @ LAR",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "14",
-                      "abbreviation": "LAR"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "6",
-                      "abbreviation": "DAL"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "4430737",
-          "type": "Total Rushing Yards (incl. overtime)",
-          "t": {
-            "stat": "rushingYards",
-            "label": "rushing yards",
-            "min": 30
-          },
-          "line": 37.5,
-          "open": 36.5,
-          "games": [
-            {
-              "v": 35.0,
-              "opp": "SF"
-            },
-            {
-              "v": 14.0,
-              "opp": "KC"
-            },
-            {
-              "v": 46.0,
-              "opp": "GB"
-            },
-            {
-              "v": 23.0,
-              "opp": "ARI"
-            },
-            {
-              "v": 45.0,
-              "opp": "WSH"
-            },
-            {
-              "v": 56.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 99.0,
-              "opp": "LV"
-            },
-            {
-              "v": 50.0,
-              "opp": "ARI"
-            },
-            {
-              "v": 49.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 80.0,
-              "opp": "PHI"
-            },
-            {
-              "v": 88.0,
-              "opp": "DEN"
-            },
-            {
-              "v": 85.0,
-              "opp": "NYG"
-            },
-            {
-              "v": 41.0,
-              "opp": "SF"
-            }
-          ],
-          "avg": 54.69230769230769,
-          "side": "over",
-          "hits": 10,
-          "hitRate": 0.7692307692307693,
-          "move": 1.0,
-          "moveAgrees": 1,
-          "edge": 0.4584615384615385,
-          "name": "Kyren Williams",
-          "pos": "RB",
-          "teamAbbr": "LAR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
-          "score": 0.6461538461538462
-        },
         {
           "ev": {
             "id": "401873137",
@@ -3935,9 +3731,95 @@
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4837248.png",
           "score": 0.5094277929155313
+        },
+        {
+          "ev": {
+            "id": "401873127",
+            "date": "2026-12-20T18:00Z",
+            "shortName": "ATL @ WSH",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "28",
+                      "abbreviation": "WSH"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "1",
+                      "abbreviation": "ATL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4575131",
+          "type": "Total Rushing Yards (incl. overtime)",
+          "t": {
+            "stat": "rushingYards",
+            "label": "rushing yards",
+            "min": 30
+          },
+          "line": 57.5,
+          "open": 63.5,
+          "games": [
+            {
+              "v": 130.0,
+              "opp": "HOU"
+            },
+            {
+              "v": 45.0,
+              "opp": "TEN"
+            },
+            {
+              "v": 14.0,
+              "opp": "ARI"
+            },
+            {
+              "v": 54.0,
+              "opp": "CIN"
+            },
+            {
+              "v": 82.0,
+              "opp": "NYG"
+            },
+            {
+              "v": 15.0,
+              "opp": "IND"
+            },
+            {
+              "v": 36.0,
+              "opp": "SEA"
+            },
+            {
+              "v": 43.0,
+              "opp": "DAL"
+            },
+            {
+              "v": 63.0,
+              "opp": "PHI"
+            }
+          ],
+          "avg": 53.55555555555556,
+          "side": "under",
+          "hits": 6,
+          "hitRate": 0.6666666666666666,
+          "move": -6.0,
+          "moveAgrees": 1,
+          "edge": 0.0685990338164251,
+          "name": "Jacory Croskey-Merritt",
+          "pos": "RB",
+          "teamAbbr": "WSH",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png",
+          "score": 0.21526570048309174
         }
       ],
-      "odds": "+596"
+      "odds": "+264"
     },
     "locked": false,
     "lockAt": "2026-12-20T14:00:00Z"
@@ -3954,6 +3836,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-16T21:05:03Z",
+  "updated": "2026-12-17T01:46:59Z",
   "since": "Week 3, 2026"
 }

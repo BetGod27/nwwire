@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "LV",
-          "ml": -303,
-          "model": 0.826,
-          "market": 0.722911696151704,
-          "edge": 0.10308830384829593,
+          "ml": -304,
+          "model": 0.83,
+          "market": 0.723075235797324,
+          "edge": 0.10692476420267594,
           "steam": true
         },
         {
@@ -3608,10 +3608,10 @@
           "key": "home",
           "teamId": "28",
           "oppAbbr": "ATL",
-          "ml": -250,
-          "model": 0.777,
-          "market": 0.6860986547085202,
-          "edge": 0.09090134529147986,
+          "ml": -251,
+          "model": 0.772,
+          "market": 0.6870458375313178,
+          "edge": 0.08495416246868226,
           "steam": true
         },
         {
@@ -3644,13 +3644,13 @@
           "teamId": "23",
           "oppAbbr": "BAL",
           "ml": -137,
-          "model": 0.675,
+          "model": 0.6709999999999999,
           "market": 0.5552803422652556,
-          "edge": 0.11971965773474447,
+          "edge": 0.11571965773474435,
           "steam": true
         }
       ],
-      "odds": "+222"
+      "odds": "+221"
     },
     "prop": {
       "legs": [
@@ -3687,7 +3687,7 @@
             "label": "rushing yards",
             "min": 30
           },
-          "line": 58.5,
+          "line": 59.5,
           "open": 63.5,
           "games": [
             {
@@ -3731,14 +3731,14 @@
           "side": "under",
           "hits": 6,
           "hitRate": 0.6666666666666666,
-          "move": -5.0,
+          "move": -4.0,
           "moveAgrees": 1,
-          "edge": 0.08452041785375115,
+          "edge": 0.099906629318394,
           "name": "Jacory Croskey-Merritt",
           "pos": "RB",
           "teamAbbr": "WSH",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png",
-          "score": 0.2311870845204178
+          "score": 0.24657329598506067
         }
       ],
       "odds": "-110"
@@ -3758,6 +3758,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-18T05:25:33Z",
+  "updated": "2026-12-18T12:48:23Z",
   "since": "Week 3, 2026"
 }

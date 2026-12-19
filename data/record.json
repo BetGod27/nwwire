@@ -3573,10 +3573,10 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "LV",
-          "ml": -307,
+          "ml": -305,
           "model": 0.83,
-          "market": 0.7247079672355135,
-          "edge": 0.10529203276448651,
+          "market": 0.7238134206219313,
+          "edge": 0.10618657937806864,
           "steam": true
         },
         {
@@ -3608,32 +3608,32 @@
           "key": "home",
           "teamId": "28",
           "oppAbbr": "ATL",
-          "ml": -250,
+          "ml": -254,
           "model": 0.772,
-          "market": 0.6860986547085202,
-          "edge": 0.08590134529147986,
+          "market": 0.6898545645698265,
+          "edge": 0.0821454354301735,
           "steam": true
         },
         {
           "ev": {
-            "id": "401873128",
+            "id": "401873134",
             "date": "2026-12-20T18:00Z",
-            "shortName": "BAL @ PIT",
+            "shortName": "NO @ TB",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "23",
-                      "abbreviation": "PIT"
+                      "id": "27",
+                      "abbreviation": "TB"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "33",
-                      "abbreviation": "BAL"
+                      "id": "18",
+                      "abbreviation": "NO"
                     }
                   }
                 ]
@@ -3641,16 +3641,16 @@
             ]
           },
           "key": "home",
-          "teamId": "23",
-          "oppAbbr": "BAL",
-          "ml": -137,
-          "model": 0.6709999999999999,
-          "market": 0.5552803422652556,
-          "edge": 0.11571965773474435,
+          "teamId": "27",
+          "oppAbbr": "NO",
+          "ml": -301,
+          "model": 0.779,
+          "market": 0.7214213762200841,
+          "edge": 0.05757862377991596,
           "steam": true
         }
       ],
-      "odds": "+221"
+      "odds": "+147"
     },
     "prop": {
       "legs": [
@@ -3673,6 +3673,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-19T00:30:34Z",
+  "updated": "2026-12-19T09:14:55Z",
   "since": "Week 3, 2026"
 }

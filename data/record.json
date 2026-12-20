@@ -3573,32 +3573,33 @@
           "key": "away",
           "teamId": "7",
           "oppAbbr": "LV",
-          "ml": -293,
+          "ml": -294,
           "model": 0.8270000000000001,
-          "market": 0.7165054426626848,
-          "edge": 0.11049455733731528,
-          "steam": true
+          "market": 0.7172789896670494,
+          "edge": 0.10972101033295067,
+          "steam": true,
+          "result": null
         },
         {
           "ev": {
-            "id": "401873127",
-            "date": "2026-12-20T18:00Z",
-            "shortName": "ATL @ WSH",
+            "id": "401873136",
+            "date": "2026-12-20T21:25Z",
+            "shortName": "DAL @ LAR",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "28",
-                      "abbreviation": "WSH"
+                      "id": "14",
+                      "abbreviation": "LAR"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "1",
-                      "abbreviation": "ATL"
+                      "id": "6",
+                      "abbreviation": "DAL"
                     }
                   }
                 ]
@@ -3606,60 +3607,355 @@
             ]
           },
           "key": "home",
-          "teamId": "28",
-          "oppAbbr": "ATL",
-          "ml": -254,
-          "model": 0.778,
-          "market": 0.6891628470575839,
-          "edge": 0.08883715294241612,
-          "steam": true
+          "teamId": "14",
+          "oppAbbr": "DAL",
+          "ml": -213,
+          "model": 0.688,
+          "market": 0.653381468643758,
+          "edge": 0.03461853135624193,
+          "steam": false,
+          "result": null
         },
         {
           "ev": {
-            "id": "401873128",
-            "date": "2026-12-20T18:00Z",
-            "shortName": "BAL @ PIT",
+            "id": "401873135",
+            "date": "2026-12-20T21:05Z",
+            "shortName": "NYJ @ ARI",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "23",
-                      "abbreviation": "PIT"
+                      "id": "22",
+                      "abbreviation": "ARI"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "33",
-                      "abbreviation": "BAL"
+                      "id": "20",
+                      "abbreviation": "NYJ"
                     }
                   }
                 ]
               }
             ]
           },
-          "key": "home",
-          "teamId": "23",
-          "oppAbbr": "BAL",
-          "ml": -140,
-          "model": 0.672,
-          "market": 0.5597945707997065,
-          "edge": 0.11220542920029353,
-          "steam": true
+          "key": "away",
+          "teamId": "20",
+          "oppAbbr": "ARI",
+          "ml": -219,
+          "model": 0.607,
+          "market": 0.6601936576584254,
+          "edge": -0.05319365765842543,
+          "steam": true,
+          "result": null
         }
       ],
-      "odds": "+220"
+      "odds": "+187"
     },
     "prop": {
       "legs": [
-
+        {
+          "ev": {
+            "id": "401873137",
+            "date": "2026-12-20T21:25Z",
+            "shortName": "DEN @ LV",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "13",
+                      "abbreviation": "LV"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "7",
+                      "abbreviation": "DEN"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4432665",
+          "type": "Total Receiving Yards (incl. overtime)",
+          "t": {
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
+          },
+          "line": 62.5,
+          "open": 60.5,
+          "games": [
+            {
+              "v": 55.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 18.0,
+              "opp": "SEA"
+            },
+            {
+              "v": 111.0,
+              "opp": "SF"
+            },
+            {
+              "v": 92.0,
+              "opp": "NYJ"
+            },
+            {
+              "v": 73.0,
+              "opp": "LAR"
+            },
+            {
+              "v": 70.0,
+              "opp": "BUF"
+            },
+            {
+              "v": 110.0,
+              "opp": "NE"
+            },
+            {
+              "v": 86.0,
+              "opp": "KC"
+            },
+            {
+              "v": 116.0,
+              "opp": "NO"
+            }
+          ],
+          "avg": 81.22222222222223,
+          "side": "over",
+          "hits": 7,
+          "hitRate": 0.7777777777777778,
+          "move": 2.0,
+          "moveAgrees": 1,
+          "edge": 0.29955555555555563,
+          "name": "Brock Bowers",
+          "pos": "TE",
+          "teamAbbr": "LV",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png",
+          "score": 0.49066666666666675,
+          "result": null
+        },
+        {
+          "ev": {
+            "id": "401873136",
+            "date": "2026-12-20T21:25Z",
+            "shortName": "DAL @ LAR",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "14",
+                      "abbreviation": "LAR"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "6",
+                      "abbreviation": "DAL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "2573401",
+          "type": "Total Receiving Yards (incl. overtime)",
+          "t": {
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
+          },
+          "line": 36.5,
+          "open": 37.5,
+          "games": [
+            {
+              "v": 37.0,
+              "opp": "SF"
+            },
+            {
+              "v": 33.0,
+              "opp": "KC"
+            },
+            {
+              "v": 14.0,
+              "opp": "GB"
+            },
+            {
+              "v": 17.0,
+              "opp": "ARI"
+            },
+            {
+              "v": 13.0,
+              "opp": "WSH"
+            },
+            {
+              "v": 14.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 14.0,
+              "opp": "LV"
+            },
+            {
+              "v": 22.0,
+              "opp": "ARI"
+            },
+            {
+              "v": 83.0,
+              "opp": "BUF"
+            },
+            {
+              "v": 67.0,
+              "opp": "PHI"
+            },
+            {
+              "v": 62.0,
+              "opp": "DEN"
+            },
+            {
+              "v": 0.0,
+              "opp": "NYG"
+            },
+            {
+              "v": 12.0,
+              "opp": "SF"
+            }
+          ],
+          "avg": 29.846153846153847,
+          "side": "under",
+          "hits": 9,
+          "hitRate": 0.6923076923076923,
+          "move": -1.0,
+          "moveAgrees": 1,
+          "edge": 0.18229715489989462,
+          "name": "Tyler Higbee",
+          "pos": "TE",
+          "teamAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573401.png",
+          "score": 0.33922023182297156,
+          "result": null
+        },
+        {
+          "ev": {
+            "id": "401873138",
+            "date": "2026-12-21T01:20Z",
+            "shortName": "DET @ MIN",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "16",
+                      "abbreviation": "MIN"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "8",
+                      "abbreviation": "DET"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "3046779",
+          "type": "Total Passing Yards (incl. overtime)",
+          "t": {
+            "stat": "passingYards",
+            "label": "passing yards",
+            "min": 150
+          },
+          "line": 243.5,
+          "open": 235.5,
+          "games": [
+            {
+              "v": 286.0,
+              "opp": "TEN"
+            },
+            {
+              "v": 258.0,
+              "opp": "ATL"
+            },
+            {
+              "v": 313.0,
+              "opp": "CHI"
+            },
+            {
+              "v": 279.0,
+              "opp": "TB"
+            },
+            {
+              "v": 303.0,
+              "opp": "NE"
+            },
+            {
+              "v": 170.0,
+              "opp": "MIA"
+            },
+            {
+              "v": 176.0,
+              "opp": "MIN"
+            },
+            {
+              "v": 303.0,
+              "opp": "GB"
+            },
+            {
+              "v": 271.0,
+              "opp": "ARI"
+            },
+            {
+              "v": 412.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 269.0,
+              "opp": "NYJ"
+            },
+            {
+              "v": 327.0,
+              "opp": "BUF"
+            },
+            {
+              "v": 206.0,
+              "opp": "NO"
+            }
+          ],
+          "avg": 274.84615384615387,
+          "side": "over",
+          "hits": 10,
+          "hitRate": 0.7692307692307693,
+          "move": 8.0,
+          "moveAgrees": 1,
+          "edge": 0.12873163797188447,
+          "name": "Jared Goff",
+          "pos": "QB",
+          "teamAbbr": "DET",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
+          "score": 0.3164239456641922,
+          "result": null
+        }
       ],
-      "odds": null
+      "odds": "+596"
     },
-    "locked": false,
-    "lockAt": "2026-12-20T14:00:00Z"
+    "locked": true,
+    "lockAt": "2026-12-20T17:05:00Z",
+    "lockedAt": "2026-12-20T19:20:17Z"
   },
   "totals": {
     "game": {
@@ -3673,6 +3969,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-20T12:19:53Z",
+  "updated": "2026-12-20T19:20:17Z",
   "since": "Week 3, 2026"
 }

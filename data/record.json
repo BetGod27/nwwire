@@ -3614,7 +3614,8 @@
           "market": 0.653381468643758,
           "edge": 0.03461853135624193,
           "steam": false,
-          "result": null
+          "result": "win",
+          "final": "30-23"
         },
         {
           "ev": {
@@ -3650,7 +3651,8 @@
           "market": 0.6601936576584254,
           "edge": -0.05319365765842543,
           "steam": true,
-          "result": null
+          "result": "win",
+          "final": "35-14"
         }
       ],
       "odds": "+187"
@@ -3845,7 +3847,8 @@
           "teamAbbr": "LAR",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573401.png",
           "score": 0.33922023182297156,
-          "result": null
+          "result": "win",
+          "actual": 4.0
         },
         {
           "ev": {
@@ -3969,6 +3972,6 @@
       "units": 5.83
     }
   },
-  "updated": "2026-12-20T19:20:17Z",
+  "updated": "2026-12-21T00:24:16Z",
   "since": "Week 3, 2026"
 }

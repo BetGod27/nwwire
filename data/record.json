@@ -4038,10 +4038,10 @@
           "key": "home",
           "teamId": "18",
           "oppAbbr": "ARI",
-          "ml": -276,
+          "ml": -277,
           "model": 0.762,
-          "market": 0.7059099583893879,
-          "edge": 0.05609004161061215,
+          "market": 0.7061093397984082,
+          "edge": 0.055890660201591835,
           "steam": true
         },
         {
@@ -4073,14 +4073,14 @@
           "key": "away",
           "teamId": "29",
           "oppAbbr": "PIT",
-          "ml": -156,
+          "ml": -151,
           "model": 0.657,
-          "market": 0.5857068876229934,
-          "edge": 0.07129311237700664,
+          "market": 0.5783496841822336,
+          "edge": 0.07865031581776638,
           "steam": true
         }
       ],
-      "odds": "+270"
+      "odds": "+274"
     },
     "prop": {
       "legs": [
@@ -4117,7 +4117,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 35.5,
+          "line": 36.5,
           "open": 28.5,
           "games": [
             {
@@ -4179,16 +4179,16 @@
           ],
           "avg": 49.142857142857146,
           "side": "over",
-          "hits": 11,
-          "hitRate": 0.7857142857142857,
-          "move": 7.0,
+          "hits": 10,
+          "hitRate": 0.7142857142857143,
+          "move": 8.0,
           "moveAgrees": 1,
-          "edge": 0.38430583501006044,
+          "edge": 0.34637964774951086,
           "name": "Ashton Jeanty",
           "pos": "RB",
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
-          "score": 0.5785915492957747
+          "score": 0.5120939334637966
         },
         {
           "ev": {
@@ -4223,7 +4223,7 @@
             "label": "rushing yards",
             "min": 30
           },
-          "line": 31.5,
+          "line": 32.5,
           "open": 30.5,
           "games": [
             {
@@ -4279,14 +4279,14 @@
           "side": "over",
           "hits": 8,
           "hitRate": 0.6666666666666666,
-          "move": 1.0,
+          "move": 2.0,
           "moveAgrees": 1,
-          "edge": 0.12169312169312177,
+          "edge": 0.08717948717948726,
           "name": "J.K. Dobbins",
           "pos": "RB",
           "teamAbbr": "JAX",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
-          "score": 0.2683597883597884
+          "score": 0.23384615384615393
         }
       ],
       "odds": "+264"
@@ -4306,6 +4306,6 @@
       "units": 4.83
     }
   },
-  "updated": "2026-12-24T10:25:38Z",
+  "updated": "2026-12-24T18:45:15Z",
   "since": "Week 3, 2026"
 }

@@ -4003,10 +4003,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "ATL",
-          "ml": -150,
+          "ml": -153,
           "model": 0.754,
-          "market": 0.5766299745977985,
-          "edge": 0.17737002540220148,
+          "market": 0.5806884664467905,
+          "edge": 0.1733115335532095,
           "steam": true
         },
         {
@@ -4038,10 +4038,10 @@
           "key": "home",
           "teamId": "18",
           "oppAbbr": "ARI",
-          "ml": -277,
+          "ml": -276,
           "model": 0.762,
-          "market": 0.7061093397984082,
-          "edge": 0.055890660201591835,
+          "market": 0.7059099583893879,
+          "edge": 0.05609004161061215,
           "steam": true
         },
         {
@@ -4073,14 +4073,14 @@
           "key": "away",
           "teamId": "29",
           "oppAbbr": "PIT",
-          "ml": -157,
+          "ml": -156,
           "model": 0.657,
-          "market": 0.5863112484708004,
-          "edge": 0.07068875152919962,
+          "market": 0.5857068876229934,
+          "edge": 0.07129311237700664,
           "steam": true
         }
       ],
-      "odds": "+271"
+      "odds": "+270"
     },
     "prop": {
       "legs": [
@@ -4117,7 +4117,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 34.5,
+          "line": 35.5,
           "open": 28.5,
           "games": [
             {
@@ -4181,17 +4181,115 @@
           "side": "over",
           "hits": 11,
           "hitRate": 0.7857142857142857,
-          "move": 6.0,
+          "move": 7.0,
           "moveAgrees": 1,
-          "edge": 0.42443064182194623,
+          "edge": 0.38430583501006044,
           "name": "Ashton Jeanty",
           "pos": "RB",
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
-          "score": 0.6187163561076605
+          "score": 0.5785915492957747
+        },
+        {
+          "ev": {
+            "id": "401873154",
+            "date": "2026-12-28T01:20Z",
+            "shortName": "JAX @ DAL",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "6",
+                      "abbreviation": "DAL"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "30",
+                      "abbreviation": "JAX"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4241985",
+          "type": "Total Rushing Yards (incl. overtime)",
+          "t": {
+            "stat": "rushingYards",
+            "label": "rushing yards",
+            "min": 30
+          },
+          "line": 31.5,
+          "open": 30.5,
+          "games": [
+            {
+              "v": 53.0,
+              "opp": "HOU"
+            },
+            {
+              "v": 47.0,
+              "opp": "PIT"
+            },
+            {
+              "v": 0.0,
+              "opp": "LV"
+            },
+            {
+              "v": 18.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 13.0,
+              "opp": "KC"
+            },
+            {
+              "v": 23.0,
+              "opp": "ARI"
+            },
+            {
+              "v": 41.0,
+              "opp": "SEA"
+            },
+            {
+              "v": 68.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 40.0,
+              "opp": "SF"
+            },
+            {
+              "v": 49.0,
+              "opp": "LAR"
+            },
+            {
+              "v": 36.0,
+              "opp": "JAX"
+            },
+            {
+              "v": 36.0,
+              "opp": "KC"
+            }
+          ],
+          "avg": 35.333333333333336,
+          "side": "over",
+          "hits": 8,
+          "hitRate": 0.6666666666666666,
+          "move": 1.0,
+          "moveAgrees": 1,
+          "edge": 0.12169312169312177,
+          "name": "J.K. Dobbins",
+          "pos": "RB",
+          "teamAbbr": "JAX",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
+          "score": 0.2683597883597884
         }
       ],
-      "odds": "-110"
+      "odds": "+264"
     },
     "locked": false,
     "lockAt": "2026-12-27T14:00:00Z"
@@ -4208,6 +4306,6 @@
       "units": 4.83
     }
   },
-  "updated": "2026-12-24T01:29:29Z",
+  "updated": "2026-12-24T10:25:38Z",
   "since": "Week 3, 2026"
 }

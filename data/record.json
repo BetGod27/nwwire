@@ -4004,9 +4004,9 @@
           "teamId": "27",
           "oppAbbr": "ATL",
           "ml": -152,
-          "model": 0.754,
+          "model": 0.75,
           "market": 0.5800559925343287,
-          "edge": 0.1739440074656713,
+          "edge": 0.1699440074656713,
           "steam": true
         },
         {
@@ -4039,9 +4039,9 @@
           "teamId": "18",
           "oppAbbr": "ARI",
           "ml": -285,
-          "model": 0.762,
+          "model": 0.7609999999999999,
           "market": 0.7114051197481354,
-          "edge": 0.05059488025186465,
+          "edge": 0.04959488025186454,
           "steam": true
         },
         {
@@ -4074,9 +4074,9 @@
           "teamId": "29",
           "oppAbbr": "PIT",
           "ml": -150,
-          "model": 0.657,
+          "model": 0.6629999999999999,
           "market": 0.5755517826825127,
-          "edge": 0.0814482173174873,
+          "edge": 0.0874482173174872,
           "steam": true
         }
       ],
@@ -4117,7 +4117,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 36.5,
+          "line": 35.5,
           "open": 28.5,
           "games": [
             {
@@ -4179,16 +4179,16 @@
           ],
           "avg": 49.142857142857146,
           "side": "over",
-          "hits": 10,
-          "hitRate": 0.7142857142857143,
-          "move": 8.0,
+          "hits": 11,
+          "hitRate": 0.7857142857142857,
+          "move": 7.0,
           "moveAgrees": 1,
-          "edge": 0.34637964774951086,
+          "edge": 0.38430583501006044,
           "name": "Ashton Jeanty",
           "pos": "RB",
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
-          "score": 0.5120939334637966
+          "score": 0.5785915492957747
         },
         {
           "ev": {
@@ -4306,6 +4306,6 @@
       "units": 4.83
     }
   },
-  "updated": "2026-12-25T01:20:54Z",
+  "updated": "2026-12-25T10:36:16Z",
   "since": "Week 3, 2026"
 }

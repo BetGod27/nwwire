@@ -4003,10 +4003,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "ATL",
-          "ml": -172,
+          "ml": -173,
           "model": 0.7559999999999999,
-          "market": 0.6067545685866297,
-          "edge": 0.1492454314133702,
+          "market": 0.6092072489908099,
+          "edge": 0.14679275100918998,
           "steam": true
         },
         {
@@ -4038,10 +4038,10 @@
           "key": "home",
           "teamId": "18",
           "oppAbbr": "ARI",
-          "ml": -274,
+          "ml": -275,
           "model": 0.7609999999999999,
-          "market": 0.7042309213127719,
-          "edge": 0.056769078687228025,
+          "market": 0.7044334975369458,
+          "edge": 0.05656650246305406,
           "steam": true
         },
         {
@@ -4073,17 +4073,107 @@
           "key": "away",
           "teamId": "29",
           "oppAbbr": "PIT",
-          "ml": -150,
+          "ml": -151,
           "model": 0.6559999999999999,
-          "market": 0.5755517826825127,
-          "edge": 0.08044821731748719,
+          "market": 0.5783496841822336,
+          "edge": 0.07765031581776627,
           "steam": true
         }
       ],
-      "odds": "+260"
+      "odds": "+258"
     },
     "prop": {
       "legs": [
+        {
+          "ev": {
+            "id": "401873146",
+            "date": "2026-12-27T18:00Z",
+            "shortName": "TB @ ATL",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "1",
+                      "abbreviation": "ATL"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "27",
+                      "abbreviation": "TB"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4870612",
+          "type": "Total Receiving Yards (incl. overtime)",
+          "t": {
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
+          },
+          "line": 31.5,
+          "open": 35.5,
+          "games": [
+            {
+              "v": 81.0,
+              "opp": "WSH"
+            },
+            {
+              "v": 22.0,
+              "opp": "CLE"
+            },
+            {
+              "v": 14.0,
+              "opp": "DET"
+            },
+            {
+              "v": 0.0,
+              "opp": "TB"
+            },
+            {
+              "v": 9.0,
+              "opp": "SF"
+            },
+            {
+              "v": 9.0,
+              "opp": "CHI"
+            },
+            {
+              "v": 15.0,
+              "opp": "BAL"
+            },
+            {
+              "v": 10.0,
+              "opp": "NO"
+            },
+            {
+              "v": 7.0,
+              "opp": "GB"
+            },
+            {
+              "v": 14.0,
+              "opp": "CAR"
+            }
+          ],
+          "avg": 18.1,
+          "side": "under",
+          "hits": 9,
+          "hitRate": 0.9,
+          "move": -4.0,
+          "moveAgrees": 1,
+          "edge": 0.42539682539682533,
+          "name": "Zachariah Branch",
+          "pos": "WR",
+          "teamAbbr": "ATL",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
+          "score": 0.6653968253968253
+        },
         {
           "ev": {
             "id": "401873152",
@@ -4265,7 +4355,7 @@
           "score": 0.29481481481481475
         }
       ],
-      "odds": "+264"
+      "odds": "+596"
     },
     "locked": false,
     "lockAt": "2026-12-27T14:00:00Z"
@@ -4282,6 +4372,6 @@
       "units": 4.83
     }
   },
-  "updated": "2026-12-26T10:01:29Z",
+  "updated": "2026-12-26T17:40:55Z",
   "since": "Week 3, 2026"
 }

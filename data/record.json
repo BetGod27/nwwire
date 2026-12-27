@@ -4003,45 +4003,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "ATL",
-          "ml": -172,
+          "ml": -177,
           "model": 0.7559999999999999,
-          "market": 0.6067545685866297,
-          "edge": 0.1492454314133702,
-          "steam": true
-        },
-        {
-          "ev": {
-            "id": "401873148",
-            "date": "2026-12-27T18:00Z",
-            "shortName": "ARI @ NO",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "18",
-                      "abbreviation": "NO"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "22",
-                      "abbreviation": "ARI"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "key": "home",
-          "teamId": "18",
-          "oppAbbr": "ARI",
-          "ml": -284,
-          "model": 0.7609999999999999,
-          "market": 0.7105993006149764,
-          "edge": 0.05040069938502345,
+          "market": 0.6140609978682792,
+          "edge": 0.14193900213172073,
           "steam": true
         },
         {
@@ -4073,14 +4038,49 @@
           "key": "away",
           "teamId": "29",
           "oppAbbr": "PIT",
-          "ml": -152,
+          "ml": -154,
           "model": 0.6559999999999999,
-          "market": 0.578989574979952,
-          "edge": 0.07701042502004796,
+          "market": 0.5823742190069057,
+          "edge": 0.07362578099309425,
+          "steam": true
+        },
+        {
+          "ev": {
+            "id": "401873148",
+            "date": "2026-12-27T18:00Z",
+            "shortName": "ARI @ NO",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "18",
+                      "abbreviation": "NO"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "22",
+                      "abbreviation": "ARI"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "key": "home",
+          "teamId": "18",
+          "oppAbbr": "ARI",
+          "ml": -346,
+          "model": 0.7609999999999999,
+          "market": 0.7457066618012635,
+          "edge": 0.01529333819873635,
           "steam": true
         }
       ],
-      "odds": "+254"
+      "odds": "+233"
     },
     "prop": {
       "legs": [
@@ -4380,6 +4380,6 @@
       "units": 4.83
     }
   },
-  "updated": "2026-12-26T21:51:18Z",
+  "updated": "2026-12-27T05:47:45Z",
   "since": "Week 3, 2026"
 }

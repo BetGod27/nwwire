@@ -4003,10 +4003,10 @@
           "key": "away",
           "teamId": "27",
           "oppAbbr": "ATL",
-          "ml": -177,
-          "model": 0.7559999999999999,
-          "market": 0.6140609978682792,
-          "edge": 0.14193900213172073,
+          "ml": -181,
+          "model": 0.75,
+          "market": 0.618786629042761,
+          "edge": 0.13121337095723895,
           "steam": true
         },
         {
@@ -4038,10 +4038,10 @@
           "key": "away",
           "teamId": "29",
           "oppAbbr": "PIT",
-          "ml": -154,
-          "model": 0.6559999999999999,
-          "market": 0.5823742190069057,
-          "edge": 0.07362578099309425,
+          "ml": -151,
+          "model": 0.662,
+          "market": 0.5772773969718915,
+          "edge": 0.08472260302810852,
           "steam": true
         },
         {
@@ -4073,123 +4073,17 @@
           "key": "home",
           "teamId": "18",
           "oppAbbr": "ARI",
-          "ml": -346,
-          "model": 0.7609999999999999,
-          "market": 0.7457066618012635,
-          "edge": 0.01529333819873635,
+          "ml": -332,
+          "model": 0.757,
+          "market": 0.7387770897832817,
+          "edge": 0.01822291021671829,
           "steam": true
         }
       ],
-      "odds": "+233"
+      "odds": "+236"
     },
     "prop": {
       "legs": [
-        {
-          "ev": {
-            "id": "401873152",
-            "date": "2026-12-27T21:05Z",
-            "shortName": "TEN @ LV",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "13",
-                      "abbreviation": "LV"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "10",
-                      "abbreviation": "TEN"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "4890973",
-          "type": "Total Receiving Yards (incl. overtime)",
-          "t": {
-            "stat": "receivingYards",
-            "label": "receiving yards",
-            "min": 30
-          },
-          "line": 36.5,
-          "open": 28.5,
-          "games": [
-            {
-              "v": 86.0,
-              "opp": "DEN"
-            },
-            {
-              "v": 29.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 66.0,
-              "opp": "CLE"
-            },
-            {
-              "v": 90.0,
-              "opp": "DEN"
-            },
-            {
-              "v": 46.0,
-              "opp": "SEA"
-            },
-            {
-              "v": -5.0,
-              "opp": "SF"
-            },
-            {
-              "v": 64.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 61.0,
-              "opp": "LAR"
-            },
-            {
-              "v": 36.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 50.0,
-              "opp": "NE"
-            },
-            {
-              "v": 68.0,
-              "opp": "KC"
-            },
-            {
-              "v": 37.0,
-              "opp": "NO"
-            },
-            {
-              "v": 15.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 45.0,
-              "opp": "MIA"
-            }
-          ],
-          "avg": 49.142857142857146,
-          "side": "over",
-          "hits": 10,
-          "hitRate": 0.7142857142857143,
-          "move": 8.0,
-          "moveAgrees": 1,
-          "edge": 0.34637964774951086,
-          "name": "Ashton Jeanty",
-          "pos": "RB",
-          "teamAbbr": "LV",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
-          "score": 0.5120939334637966
-        },
         {
           "ev": {
             "id": "401873146",
@@ -4216,77 +4110,69 @@
               }
             ]
           },
-          "ath": "4361409",
-          "type": "Total Receptions (incl. overtime)",
+          "ath": "4870612",
+          "type": "Total Receiving Yards (incl. overtime)",
           "t": {
-            "stat": "receptions",
-            "label": "receptions",
-            "min": 2.5
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
           },
-          "line": 2.5,
-          "open": 3.5,
+          "line": 31.5,
+          "open": 35.5,
           "games": [
             {
-              "v": 4.0,
+              "v": 81.0,
               "opp": "WSH"
             },
             {
-              "v": 1.0,
+              "v": 22.0,
               "opp": "CLE"
             },
             {
-              "v": 3.0,
-              "opp": "KC"
+              "v": 14.0,
+              "opp": "DET"
             },
             {
-              "v": 2.0,
-              "opp": "CIN"
-            },
-            {
-              "v": 2.0,
+              "v": 0.0,
               "opp": "TB"
             },
             {
-              "v": 1.0,
+              "v": 9.0,
               "opp": "SF"
             },
             {
-              "v": 3.0,
+              "v": 9.0,
               "opp": "CHI"
             },
             {
-              "v": 2.0,
+              "v": 15.0,
               "opp": "BAL"
             },
             {
-              "v": 2.0,
+              "v": 10.0,
               "opp": "NO"
             },
             {
-              "v": 1.0,
+              "v": 7.0,
               "opp": "GB"
             },
             {
-              "v": 2.0,
+              "v": 14.0,
               "opp": "CAR"
-            },
-            {
-              "v": 1.0,
-              "opp": "PIT"
             }
           ],
-          "avg": 2.0,
+          "avg": 18.1,
           "side": "under",
           "hits": 9,
-          "hitRate": 0.75,
-          "move": -1.0,
+          "hitRate": 0.9,
+          "move": -4.0,
           "moveAgrees": 1,
-          "edge": 0.2,
-          "name": "Jahan Dotson",
+          "edge": 0.42539682539682533,
+          "name": "Zachariah Branch",
           "pos": "WR",
           "teamAbbr": "ATL",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361409.png",
-          "score": 0.38000000000000006
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
+          "score": 0.6653968253968253
         },
         {
           "ev": {
@@ -4363,7 +4249,7 @@
           "score": 0.29481481481481475
         }
       ],
-      "odds": "+596"
+      "odds": "+264"
     },
     "locked": false,
     "lockAt": "2026-12-27T14:00:00Z"
@@ -4380,6 +4266,6 @@
       "units": 4.83
     }
   },
-  "updated": "2026-12-27T05:47:45Z",
+  "updated": "2026-12-27T13:20:15Z",
   "since": "Week 3, 2026"
 }

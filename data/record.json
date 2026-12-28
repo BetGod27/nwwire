@@ -4008,7 +4008,8 @@
           "market": 0.5653184981128025,
           "edge": 0.039681501887197435,
           "steam": true,
-          "result": null
+          "result": "loss",
+          "final": "9-20"
         },
         {
           "ev": {
@@ -4080,10 +4081,13 @@
           "market": 0.4227226030281085,
           "edge": 0.11027739697189143,
           "steam": false,
-          "result": null
+          "result": "loss",
+          "final": "10-16"
         }
       ],
-      "odds": "+500"
+      "odds": "+500",
+      "result": "loss",
+      "units": -1.0
     },
     "prop": {
       "legs": [
@@ -4164,7 +4168,8 @@
           "teamAbbr": "TEN",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431353.png",
           "score": 0.6443593519882179,
-          "result": null
+          "result": "win",
+          "actual": 30.0
         },
         {
           "ev": {
@@ -4370,7 +4375,8 @@
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
           "score": 0.5120939334637966,
-          "result": null
+          "result": "win",
+          "actual": 56.0
         }
       ],
       "odds": "+596"
@@ -4382,8 +4388,8 @@
   "totals": {
     "game": {
       "w": 6,
-      "l": 6,
-      "units": 3.47
+      "l": 7,
+      "units": 2.47
     },
     "prop": {
       "w": 3,
@@ -4391,6 +4397,6 @@
       "units": 4.83
     }
   },
-  "updated": "2026-12-27T19:48:43Z",
+  "updated": "2026-12-28T01:07:06Z",
   "since": "Week 3, 2026"
 }

@@ -4045,7 +4045,8 @@
           "market": 0.617381798305548,
           "edge": 0.010618201694452045,
           "steam": true,
-          "result": null
+          "result": "win",
+          "final": "30-24"
         },
         {
           "ev": {
@@ -4268,7 +4269,8 @@
           "teamAbbr": "JAX",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
           "score": 0.23384615384615393,
-          "result": null
+          "result": "win",
+          "actual": 79.0
         },
         {
           "ev": {
@@ -4379,7 +4381,9 @@
           "actual": 56.0
         }
       ],
-      "odds": "+596"
+      "odds": "+596",
+      "result": "win",
+      "units": 5.96
     },
     "locked": true,
     "lockAt": "2026-12-27T17:05:00Z",
@@ -4392,11 +4396,11 @@
       "units": 2.47
     },
     "prop": {
-      "w": 3,
+      "w": 4,
       "l": 8,
-      "units": 4.83
+      "units": 10.79
     }
   },
-  "updated": "2026-12-28T01:07:06Z",
+  "updated": "2026-12-28T11:33:27Z",
   "since": "Week 3, 2026"
 }

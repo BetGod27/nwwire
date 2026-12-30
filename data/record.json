@@ -4425,32 +4425,32 @@
           "key": "home",
           "teamId": "6",
           "oppAbbr": "NYG",
-          "ml": -184,
-          "model": 0.6859999999999999,
-          "market": 0.6229421136484334,
-          "edge": 0.0630578863515665,
+          "ml": -160,
+          "model": 0.6890000000000001,
+          "market": 0.5911949685534592,
+          "edge": 0.09780503144654085,
           "steam": false
         },
         {
           "ev": {
-            "id": "401873157",
-            "date": "2027-01-04T01:20Z",
-            "shortName": "DEN @ NE",
+            "id": "401873164",
+            "date": "2027-01-03T18:00Z",
+            "shortName": "NO @ ATL",
             "competitions": [
               {
                 "competitors": [
                   {
                     "homeAway": "home",
                     "team": {
-                      "id": "17",
-                      "abbreviation": "NE"
+                      "id": "1",
+                      "abbreviation": "ATL"
                     }
                   },
                   {
                     "homeAway": "away",
                     "team": {
-                      "id": "7",
-                      "abbreviation": "DEN"
+                      "id": "18",
+                      "abbreviation": "NO"
                     }
                   }
                 ]
@@ -4458,12 +4458,12 @@
             ]
           },
           "key": "away",
-          "teamId": "7",
-          "oppAbbr": "NE",
-          "ml": -142,
-          "model": 0.624,
-          "market": 0.5634920634920635,
-          "edge": 0.06050793650793651,
+          "teamId": "18",
+          "oppAbbr": "ATL",
+          "ml": -145,
+          "model": 0.634,
+          "market": 0.5678250132298465,
+          "edge": 0.06617498677015354,
           "steam": true
         },
         {
@@ -4495,14 +4495,14 @@
           "key": "away",
           "teamId": "13",
           "oppAbbr": "ARI",
-          "ml": -269,
+          "ml": -265,
           "model": 0.7140000000000001,
-          "market": 0.7006060901102646,
-          "edge": 0.013393909889735434,
+          "market": 0.697772625652066,
+          "edge": 0.016227374347934087,
           "steam": true
         }
       ],
-      "odds": "+261"
+      "odds": "+278"
     },
     "prop": {
       "legs": [
@@ -4602,6 +4602,92 @@
         },
         {
           "ev": {
+            "id": "401873162",
+            "date": "2027-01-03T18:00Z",
+            "shortName": "IND @ CLE",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "5",
+                      "abbreviation": "CLE"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "11",
+                      "abbreviation": "IND"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "5081397",
+          "type": "Total Rushing Yards (incl. overtime)",
+          "t": {
+            "stat": "rushingYards",
+            "label": "rushing yards",
+            "min": 30
+          },
+          "line": 30.5,
+          "open": 34.5,
+          "games": [
+            {
+              "v": 28.0,
+              "opp": "BAL"
+            },
+            {
+              "v": 48.0,
+              "opp": "NYG"
+            },
+            {
+              "v": 45.0,
+              "opp": "ATL"
+            },
+            {
+              "v": 25.0,
+              "opp": "CIN"
+            },
+            {
+              "v": 11.0,
+              "opp": "LV"
+            },
+            {
+              "v": 6.0,
+              "opp": "HOU"
+            },
+            {
+              "v": 21.0,
+              "opp": "NO"
+            },
+            {
+              "v": 7.0,
+              "opp": "PIT"
+            },
+            {
+              "v": 45.0,
+              "opp": "TEN"
+            }
+          ],
+          "avg": 26.22222222222222,
+          "side": "under",
+          "hits": 6,
+          "hitRate": 0.6666666666666666,
+          "move": -4.0,
+          "moveAgrees": 1,
+          "edge": 0.14025500910746816,
+          "name": "Dylan Sampson",
+          "pos": "RB",
+          "teamAbbr": "CLE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081397.png",
+          "score": 0.2869216757741348
+        },
+        {
+          "ev": {
             "id": "401873157",
             "date": "2027-01-04T01:20Z",
             "shortName": "DEN @ NE",
@@ -4633,7 +4719,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 31.5,
+          "line": 30.5,
           "open": 26.5,
           "games": [
             {
@@ -4701,17 +4787,17 @@
           "side": "over",
           "hits": 10,
           "hitRate": 0.6666666666666666,
-          "move": 5.0,
+          "move": 4.0,
           "moveAgrees": 1,
-          "edge": 0.17248677248677238,
+          "edge": 0.21092896174863376,
           "name": "Hunter Henry",
           "pos": "TE",
           "teamAbbr": "NE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046439.png",
-          "score": 0.319153439153439
+          "score": 0.3575956284153004
         }
       ],
-      "odds": "+264"
+      "odds": "+596"
     },
     "locked": false,
     "lockAt": "2027-01-03T14:00:00Z"
@@ -4728,6 +4814,6 @@
       "units": 10.79
     }
   },
-  "updated": "2026-12-30T06:32:15Z",
+  "updated": "2026-12-30T19:18:06Z",
   "since": "Week 3, 2026"
 }

@@ -4460,10 +4460,10 @@
           "key": "home",
           "teamId": "6",
           "oppAbbr": "NYG",
-          "ml": -162,
+          "ml": -163,
           "model": 0.6890000000000001,
-          "market": 0.5943895717868533,
-          "edge": 0.0946104282131468,
+          "market": 0.5949546441607244,
+          "edge": 0.09404535583927565,
           "steam": false
         },
         {
@@ -4495,10 +4495,10 @@
           "key": "away",
           "teamId": "18",
           "oppAbbr": "ATL",
-          "ml": -133,
+          "ml": -132,
           "model": 0.634,
-          "market": 0.5487032481744757,
-          "edge": 0.08529675182552432,
+          "market": 0.5467333541731791,
+          "edge": 0.08726664582682087,
           "steam": true
         }
       ],
@@ -4506,6 +4506,96 @@
     },
     "prop": {
       "legs": [
+        {
+          "ev": {
+            "id": "401873170",
+            "date": "2027-01-03T21:25Z",
+            "shortName": "PHI @ SF",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "25",
+                      "abbreviation": "SF"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "21",
+                      "abbreviation": "PHI"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "3121023",
+          "type": "Total Receiving Yards (incl. overtime)",
+          "t": {
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
+          },
+          "line": 31.5,
+          "open": 26.5,
+          "games": [
+            {
+              "v": 39.0,
+              "opp": "HOU"
+            },
+            {
+              "v": 9.0,
+              "opp": "DAL"
+            },
+            {
+              "v": 38.0,
+              "opp": "PIT"
+            },
+            {
+              "v": 50.0,
+              "opp": "NYG"
+            },
+            {
+              "v": 30.0,
+              "opp": "WSH"
+            },
+            {
+              "v": 48.0,
+              "opp": "DAL"
+            },
+            {
+              "v": 61.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 38.0,
+              "opp": "JAX"
+            },
+            {
+              "v": 4.0,
+              "opp": "TEN"
+            },
+            {
+              "v": 77.0,
+              "opp": "WSH"
+            }
+          ],
+          "avg": 39.4,
+          "side": "over",
+          "hits": 7,
+          "hitRate": 0.7,
+          "move": 5.0,
+          "moveAgrees": 1,
+          "edge": 0.25079365079365074,
+          "name": "Dallas Goedert",
+          "pos": "TE",
+          "teamAbbr": "PHI",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png",
+          "score": 0.41079365079365077
+        },
         {
           "ev": {
             "id": "401873168",
@@ -4709,116 +4799,6 @@
           "teamAbbr": "NE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png",
           "score": 0.36571428571428566
-        },
-        {
-          "ev": {
-            "id": "401873157",
-            "date": "2027-01-04T01:20Z",
-            "shortName": "DEN @ NE",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "17",
-                      "abbreviation": "NE"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "7",
-                      "abbreviation": "DEN"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "3046439",
-          "type": "Total Receiving Yards (incl. overtime)",
-          "t": {
-            "stat": "receivingYards",
-            "label": "receiving yards",
-            "min": 30
-          },
-          "line": 31.5,
-          "open": 26.5,
-          "games": [
-            {
-              "v": 17.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 40.0,
-              "opp": "KC"
-            },
-            {
-              "v": 43.0,
-              "opp": "MIN"
-            },
-            {
-              "v": 33.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 38.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 22.0,
-              "opp": "DET"
-            },
-            {
-              "v": 35.0,
-              "opp": "GB"
-            },
-            {
-              "v": 30.0,
-              "opp": "MIA"
-            },
-            {
-              "v": 71.0,
-              "opp": "CHI"
-            },
-            {
-              "v": 48.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 44.0,
-              "opp": "LV"
-            },
-            {
-              "v": 62.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 5.0,
-              "opp": "JAX"
-            },
-            {
-              "v": 40.0,
-              "opp": "PIT"
-            },
-            {
-              "v": 26.0,
-              "opp": "SEA"
-            }
-          ],
-          "avg": 36.93333333333333,
-          "side": "over",
-          "hits": 10,
-          "hitRate": 0.6666666666666666,
-          "move": 5.0,
-          "moveAgrees": 1,
-          "edge": 0.17248677248677238,
-          "name": "Hunter Henry",
-          "pos": "TE",
-          "teamAbbr": "NE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046439.png",
-          "score": 0.319153439153439
         }
       ],
       "odds": "+596"
@@ -4838,6 +4818,6 @@
       "units": 10.79
     }
   },
-  "updated": "2026-12-31T17:13:35Z",
+  "updated": "2026-12-31T23:37:57Z",
   "since": "Week 3, 2026"
 }

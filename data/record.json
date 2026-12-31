@@ -4425,10 +4425,10 @@
           "key": "home",
           "teamId": "6",
           "oppAbbr": "NYG",
-          "ml": -160,
+          "ml": -158,
           "model": 0.6890000000000001,
-          "market": 0.5911949685534592,
-          "edge": 0.09780503144654085,
+          "market": 0.5889887210858344,
+          "edge": 0.10001127891416561,
           "steam": false
         },
         {
@@ -4495,10 +4495,10 @@
           "key": "away",
           "teamId": "13",
           "oppAbbr": "ARI",
-          "ml": -264,
+          "ml": -268,
           "model": 0.7140000000000001,
-          "market": 0.6968889481047232,
-          "edge": 0.01711105189527684,
+          "market": 0.6997389033942559,
+          "edge": 0.01426109660574415,
           "steam": true
         }
       ],
@@ -4506,6 +4506,116 @@
     },
     "prop": {
       "legs": [
+        {
+          "ev": {
+            "id": "401873168",
+            "date": "2027-01-03T21:05Z",
+            "shortName": "LV @ ARI",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "22",
+                      "abbreviation": "ARI"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "13",
+                      "abbreviation": "LV"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4890973",
+          "type": "Total Receiving Yards (incl. overtime)",
+          "t": {
+            "stat": "receivingYards",
+            "label": "receiving yards",
+            "min": 30
+          },
+          "line": 40.5,
+          "open": 32.5,
+          "games": [
+            {
+              "v": 56.0,
+              "opp": "TEN"
+            },
+            {
+              "v": 86.0,
+              "opp": "DEN"
+            },
+            {
+              "v": 29.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 66.0,
+              "opp": "CLE"
+            },
+            {
+              "v": 90.0,
+              "opp": "DEN"
+            },
+            {
+              "v": 46.0,
+              "opp": "SEA"
+            },
+            {
+              "v": -5.0,
+              "opp": "SF"
+            },
+            {
+              "v": 64.0,
+              "opp": "NYJ"
+            },
+            {
+              "v": 61.0,
+              "opp": "LAR"
+            },
+            {
+              "v": 36.0,
+              "opp": "BUF"
+            },
+            {
+              "v": 50.0,
+              "opp": "NE"
+            },
+            {
+              "v": 68.0,
+              "opp": "KC"
+            },
+            {
+              "v": 37.0,
+              "opp": "NO"
+            },
+            {
+              "v": 15.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 45.0,
+              "opp": "MIA"
+            }
+          ],
+          "avg": 49.6,
+          "side": "over",
+          "hits": 10,
+          "hitRate": 0.6666666666666666,
+          "move": 8.0,
+          "moveAgrees": 1,
+          "edge": 0.2246913580246914,
+          "name": "Ashton Jeanty",
+          "pos": "RB",
+          "teamAbbr": "LV",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
+          "score": 0.3713580246913581
+        },
         {
           "ev": {
             "id": "401873157",
@@ -4685,116 +4795,6 @@
           "teamAbbr": "CLE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081397.png",
           "score": 0.2869216757741348
-        },
-        {
-          "ev": {
-            "id": "401873157",
-            "date": "2027-01-04T01:20Z",
-            "shortName": "DEN @ NE",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "17",
-                      "abbreviation": "NE"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "7",
-                      "abbreviation": "DEN"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "3046439",
-          "type": "Total Receiving Yards (incl. overtime)",
-          "t": {
-            "stat": "receivingYards",
-            "label": "receiving yards",
-            "min": 30
-          },
-          "line": 30.5,
-          "open": 26.5,
-          "games": [
-            {
-              "v": 17.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 40.0,
-              "opp": "KC"
-            },
-            {
-              "v": 43.0,
-              "opp": "MIN"
-            },
-            {
-              "v": 33.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 38.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 22.0,
-              "opp": "DET"
-            },
-            {
-              "v": 35.0,
-              "opp": "GB"
-            },
-            {
-              "v": 30.0,
-              "opp": "MIA"
-            },
-            {
-              "v": 71.0,
-              "opp": "CHI"
-            },
-            {
-              "v": 48.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 44.0,
-              "opp": "LV"
-            },
-            {
-              "v": 62.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 5.0,
-              "opp": "JAX"
-            },
-            {
-              "v": 40.0,
-              "opp": "PIT"
-            },
-            {
-              "v": 26.0,
-              "opp": "SEA"
-            }
-          ],
-          "avg": 36.93333333333333,
-          "side": "over",
-          "hits": 10,
-          "hitRate": 0.6666666666666666,
-          "move": 4.0,
-          "moveAgrees": 1,
-          "edge": 0.21092896174863376,
-          "name": "Hunter Henry",
-          "pos": "TE",
-          "teamAbbr": "NE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046439.png",
-          "score": 0.3575956284153004
         }
       ],
       "odds": "+596"
@@ -4814,6 +4814,6 @@
       "units": 10.79
     }
   },
-  "updated": "2026-12-30T23:38:47Z",
+  "updated": "2026-12-31T06:24:43Z",
   "since": "Week 3, 2026"
 }

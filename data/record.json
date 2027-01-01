@@ -4460,10 +4460,10 @@
           "key": "home",
           "teamId": "6",
           "oppAbbr": "NYG",
-          "ml": -157,
+          "ml": -156,
           "model": 0.6920000000000001,
-          "market": 0.5863112484708004,
-          "edge": 0.10568875152919965,
+          "market": 0.5846583165682393,
+          "edge": 0.10734168343176076,
           "steam": false
         },
         {
@@ -4495,17 +4495,119 @@
           "key": "away",
           "teamId": "18",
           "oppAbbr": "ATL",
-          "ml": -132,
+          "ml": -131,
           "model": 0.642,
-          "market": 0.5467333541731791,
-          "edge": 0.09526664582682087,
+          "market": 0.5447468516584222,
+          "edge": 0.09725314834157783,
           "steam": true
         }
       ],
-      "odds": "+382"
+      "odds": "+385"
     },
     "prop": {
       "legs": [
+        {
+          "ev": {
+            "id": "401873159",
+            "date": "2027-01-03T18:00Z",
+            "shortName": "LAR @ TB",
+            "competitions": [
+              {
+                "competitors": [
+                  {
+                    "homeAway": "home",
+                    "team": {
+                      "id": "27",
+                      "abbreviation": "TB"
+                    }
+                  },
+                  {
+                    "homeAway": "away",
+                    "team": {
+                      "id": "14",
+                      "abbreviation": "LAR"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "ath": "4430871",
+          "type": "Total Rushing Yards (incl. overtime)",
+          "t": {
+            "stat": "rushingYards",
+            "label": "rushing yards",
+            "min": 30
+          },
+          "line": 69.5,
+          "open": 79.5,
+          "games": [
+            {
+              "v": 125.0,
+              "opp": "ATL"
+            },
+            {
+              "v": 93.0,
+              "opp": "NO"
+            },
+            {
+              "v": 24.0,
+              "opp": "BAL"
+            },
+            {
+              "v": 0.0,
+              "opp": "LAC"
+            },
+            {
+              "v": 0.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 0.0,
+              "opp": "DET"
+            },
+            {
+              "v": 0.0,
+              "opp": "CHI"
+            },
+            {
+              "v": 0.0,
+              "opp": "ATL"
+            },
+            {
+              "v": 52.0,
+              "opp": "CAR"
+            },
+            {
+              "v": 18.0,
+              "opp": "DAL"
+            },
+            {
+              "v": 10.0,
+              "opp": "GB"
+            },
+            {
+              "v": 0.0,
+              "opp": "MIN"
+            },
+            {
+              "v": 0.0,
+              "opp": "CLE"
+            }
+          ],
+          "avg": 24.76923076923077,
+          "side": "under",
+          "hits": 11,
+          "hitRate": 0.8461538461538461,
+          "move": -10.0,
+          "moveAgrees": 1,
+          "edge": 0.6436081903707802,
+          "name": "Sean Tucker",
+          "pos": "RB",
+          "teamAbbr": "TB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430871.png",
+          "score": 0.8184615384615385
+        },
         {
           "ev": {
             "id": "401873170",
@@ -4539,7 +4641,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 30.5,
+          "line": 31.5,
           "open": 26.5,
           "games": [
             {
@@ -4587,108 +4689,14 @@
           "side": "over",
           "hits": 7,
           "hitRate": 0.7,
-          "move": 4.0,
+          "move": 5.0,
           "moveAgrees": 1,
-          "edge": 0.29180327868852457,
+          "edge": 0.25079365079365074,
           "name": "Dallas Goedert",
           "pos": "TE",
           "teamAbbr": "PHI",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png",
-          "score": 0.4518032786885246
-        },
-        {
-          "ev": {
-            "id": "401873157",
-            "date": "2027-01-04T01:20Z",
-            "shortName": "DEN @ NE",
-            "competitions": [
-              {
-                "competitors": [
-                  {
-                    "homeAway": "home",
-                    "team": {
-                      "id": "17",
-                      "abbreviation": "NE"
-                    }
-                  },
-                  {
-                    "homeAway": "away",
-                    "team": {
-                      "id": "7",
-                      "abbreviation": "DEN"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          "ath": "2991662",
-          "type": "Total Receiving Yards (incl. overtime)",
-          "t": {
-            "stat": "receivingYards",
-            "label": "receiving yards",
-            "min": 30
-          },
-          "line": 31.5,
-          "open": 27.5,
-          "games": [
-            {
-              "v": 0.0,
-              "opp": "NYJ"
-            },
-            {
-              "v": 33.0,
-              "opp": "KC"
-            },
-            {
-              "v": 14.0,
-              "opp": "MIN"
-            },
-            {
-              "v": 42.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 32.0,
-              "opp": "LAC"
-            },
-            {
-              "v": 48.0,
-              "opp": "DET"
-            },
-            {
-              "v": 36.0,
-              "opp": "GB"
-            },
-            {
-              "v": 53.0,
-              "opp": "BUF"
-            },
-            {
-              "v": 87.0,
-              "opp": "JAX"
-            },
-            {
-              "v": 18.0,
-              "opp": "PIT"
-            },
-            {
-              "v": 51.0,
-              "opp": "SEA"
-            }
-          ],
-          "avg": 37.63636363636363,
-          "side": "over",
-          "hits": 8,
-          "hitRate": 0.7272727272727273,
-          "move": 4.0,
-          "moveAgrees": 1,
-          "edge": 0.1948051948051947,
-          "name": "Mack Hollins",
-          "pos": "WR",
-          "teamAbbr": "NE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png",
-          "score": 0.36571428571428566
+          "score": 0.41079365079365077
         },
         {
           "ev": {
@@ -4723,7 +4731,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 43.5,
+          "line": 40.5,
           "open": 32.5,
           "games": [
             {
@@ -4791,14 +4799,14 @@
           "side": "over",
           "hits": 10,
           "hitRate": 0.6666666666666666,
-          "move": 11.0,
+          "move": 8.0,
           "moveAgrees": 1,
-          "edge": 0.1402298850574713,
+          "edge": 0.2246913580246914,
           "name": "Ashton Jeanty",
           "pos": "RB",
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
-          "score": 0.28689655172413797
+          "score": 0.3713580246913581
         }
       ],
       "odds": "+596"
@@ -4818,6 +4826,6 @@
       "units": 10.79
     }
   },
-  "updated": "2027-01-01T17:26:39Z",
+  "updated": "2027-01-01T23:39:54Z",
   "since": "Week 3, 2026"
 }

@@ -4460,10 +4460,10 @@
           "key": "home",
           "teamId": "6",
           "oppAbbr": "NYG",
-          "ml": -156,
+          "ml": -158,
           "model": 0.6920000000000001,
-          "market": 0.5846583165682393,
-          "edge": 0.10734168343176076,
+          "market": 0.5889887210858344,
+          "edge": 0.10301127891416562,
           "steam": false
         },
         {
@@ -4502,7 +4502,7 @@
           "steam": true
         }
       ],
-      "odds": "+385"
+      "odds": "+382"
     },
     "prop": {
       "legs": [
@@ -4731,7 +4731,7 @@
             "label": "receiving yards",
             "min": 30
           },
-          "line": 40.5,
+          "line": 41.5,
           "open": 32.5,
           "games": [
             {
@@ -4799,14 +4799,14 @@
           "side": "over",
           "hits": 10,
           "hitRate": 0.6666666666666666,
-          "move": 8.0,
+          "move": 9.0,
           "moveAgrees": 1,
-          "edge": 0.2246913580246914,
+          "edge": 0.1951807228915663,
           "name": "Ashton Jeanty",
           "pos": "RB",
           "teamAbbr": "LV",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
-          "score": 0.3713580246913581
+          "score": 0.34184738955823296
         }
       ],
       "odds": "+596"
@@ -4826,6 +4826,6 @@
       "units": 10.79
     }
   },
-  "updated": "2027-01-01T23:39:54Z",
+  "updated": "2027-01-02T06:20:32Z",
   "since": "Week 3, 2026"
 }
